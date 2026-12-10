@@ -273,7 +273,8 @@ html[dir='rtl'] .st-bar span { transform-origin: right; }
 .jt-card small { font-size: 12px; color: var(--text-2); }
 @media (max-width: 700px) {
   .jt-card small { display: none; }
-  .journey-tag { transform: none !important; left: 50%; top: auto; bottom: 182px; }
+  .journey-tag { transform: none !important; left: 16px; top: auto; bottom: 104px; }
+  .journey-tag .jt-card { width: max-content; max-width: calc(100vw - 110px); }
   .jt-card::after { display: none; }
   .hero-copy { padding-top: 104px; isolation: isolate; }
   .hero-copy::before { content: ''; position: absolute; inset: 0 -20px -30px; z-index: -1; background: linear-gradient(var(--bg) 70%, transparent); }
