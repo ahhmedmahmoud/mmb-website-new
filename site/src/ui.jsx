@@ -29,3 +29,31 @@ export const Eyebrow = ({ children }) => (
 export const Arrow = () => (
   <svg className="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2" /></svg>
 )
+
+/**
+ * ChevronWatermark — massive brand chevron pattern used as hero/section watermark.
+ * Mirrors the stationery: first chevron yellow, next 4 alternating white/outline.
+ * Scales to its container via viewBox.
+ */
+export const ChevronWatermark = ({ className = '', count = 5 }) => {
+  // Chevron width = 80, gap = 20, arrow depth = 40; one unit = 100 wide
+  const unit = 100
+  const h = 240
+  return (
+    <svg className={`chev-mark ${className}`} viewBox={`0 0 ${unit * count + 40} ${h}`} aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+      {Array.from({ length: count }).map((_, i) => {
+        const x = i * unit
+        const fill = i === 0 ? 'var(--y)' : i % 2 ? 'var(--text)' : 'var(--text)'
+        const opacity = i === 0 ? 1 : i === 1 ? 0.95 : i === 2 ? 0.55 : i === 3 ? 0.25 : 0.12
+        return (
+          <path
+            key={i}
+            d={`M${x} 0h80l40 ${h / 2}-40 ${h / 2}h-80l40 -${h / 2}z`}
+            fill={fill}
+            opacity={opacity}
+          />
+        )
+      })}
+    </svg>
+  )
+}

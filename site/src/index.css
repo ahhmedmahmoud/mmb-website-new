@@ -137,6 +137,8 @@ html[lang='ar'] .display, html[lang='ar'] .h-mega, html[lang='ar'] .h-huge {
 }
 @media (max-width: 860px) { .gps-rail { display: none; } }
 
+
+
 /* ============ Reveal animations (scroll-triggered) ============ */
 @keyframes rise-in { from { opacity: 0; transform: translate3d(0, 28px, 0); } to { opacity: 1; transform: none; } }
 @keyframes mask-in { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
