@@ -65,7 +65,6 @@ export const content = {
       title: 'كل ما تحتاجه حاويتك.. من التحميل حتى التسليم.',
       items: [
         ['نقل الحاويات الجافة', 'من الرصيف إلى باب منشأتك، ومن منشأتك إلى الرصيف. ٢٠ و٤٠ قدم FCL.'],
-        ['النقل المبرّد (Reefer)', 'مقطورات برّاد ١٣.٦٠ م للشحنات المبرّدة والمجمّدة بدرجات حرارة مضبوطة.'],
         ['أسطول مخصص', 'لديك شحنات أسبوعية؟ نحتفظ بشاحنات نشغّلها بأنفسنا لخدمتك بأولوية في الجدولة.'],
         ['التتبّع وبوابة العميل', 'شاشة واحدة لجميع شحناتك: موقعها، حالتها، تقاريرها، وربط مباشر بنظامك.'],
         ['النقل المؤمَّن', 'الشاحنة والشحنة والسائق، جميعها مغطاة بالتأمين. وتغطية إضافية للبضائع عالية القيمة.'],
@@ -103,7 +102,6 @@ export const content = {
         heading: 'الأسطول',
         intro: 'شاحنات تراكتور مملوكة بالكامل، مع نوعين من المقطورات لتغطية جميع أنواع الشحنات.',
         items: [
-          ['براد (Reefer) 13.60 م', 'للشحنات المبرّدة والمجمّدة بدرجات حرارة مضبوطة.', 'shield'],
           ['ستائرية (Curtainsider) 13.60 م', 'للشحنات الجافة ذات التحميل الجانبي السريع.', 'container'],
           ['صيانة داخلية', 'ورشة ومتابعة فنية تحافظ على الأسطول في أعلى جاهزية.', 'wrench'],
         ],
@@ -239,7 +237,6 @@ export const content = {
       title: 'Everything your container needs — from pickup to delivery.',
       items: [
         ['Dry Container Transport', 'Port to your door, and your door to port. 20ft and 40ft FCL.'],
-        ['Reefer Transport', '13.60 m refrigerated trailers for chilled and frozen cargo at controlled temperatures.'],
         ['Dedicated Fleet', 'Weekly shipments? We keep trucks running under our control, serving you at priority.'],
         ['GPS Tracking & Portal', 'One screen for every shipment: location, status, reports, and a direct feed into your system.'],
         ['Insured Transportation', 'Truck, cargo and driver are covered. Extra cover for high-value shipments.'],
@@ -277,7 +274,6 @@ export const content = {
         heading: 'The Fleet',
         intro: 'Owned tractor units with two trailer types, built to cover every kind of shipment.',
         items: [
-          ['Reefer 13.60m', 'Temperature-controlled trailers for chilled and frozen loads.', 'shield'],
           ['Curtainsider 13.60m', 'Dry-goods trailers with fast side-loading.', 'container'],
           ['In-house maintenance', 'Workshop and technical team keeping the fleet road-ready.', 'wrench'],
         ],

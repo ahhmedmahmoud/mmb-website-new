@@ -87,8 +87,8 @@ html[lang='ar'] .display, html[lang='ar'] .h-mega, html[lang='ar'] .h-huge {
   letter-spacing: -0.01em;
   font-weight: 900;
 }
-.h-mega { font-size: clamp(56px, 12vw, 200px); }
-.h-huge { font-size: clamp(44px, 8vw, 128px); }
+.h-mega { font-size: clamp(44px, 8vw, 128px); }
+.h-huge { font-size: clamp(36px, 6vw, 88px); }
 .mono { font-family: var(--ff-mono); font-feature-settings: 'tnum'; letter-spacing: -0.02em; }
 .hl { position: relative; display: inline-block; color: inherit; }
 .hl::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0.08em; height: .25em; background: var(--y); z-index: -1; opacity: .9; }
@@ -196,11 +196,11 @@ html[lang='en'] .eyebrow { text-transform: uppercase; letter-spacing: .1em; font
 html[dir='rtl'] .chev { transform: scaleX(-1); }
 .h2 {
   font-family: var(--ff-display);
-  font-size: clamp(40px, 7vw, 104px);
-  line-height: .98;
+  font-size: clamp(32px, 4.6vw, 64px);
+  line-height: 1.05;
   font-weight: 800;
-  letter-spacing: -.028em;
-  max-width: 16ch;
+  letter-spacing: -.022em;
+  max-width: 20ch;
   text-wrap: balance;
 }
 html[lang='ar'] .h2 { font-weight: 900; line-height: 1.08; letter-spacing: -.015em; }
@@ -315,11 +315,11 @@ html[dir='ltr'] .hero-shade { background: linear-gradient(180deg, var(--bg) 0%, 
 /* === Cinematic mega hero headline === */
 .hero-title {
   font-family: var(--ff-display);
-  font-size: clamp(56px, min(11vw, 18vh), 184px);
+  font-size: clamp(44px, min(7.5vw, 13vh), 120px);
   font-weight: 700;
-  line-height: .96;
-  letter-spacing: -.035em;
-  max-width: 14ch;
+  line-height: 1.02;
+  letter-spacing: -.028em;
+  max-width: 16ch;
   text-wrap: balance;
 }
 html[lang='en'] .hero-title { max-width: 16ch; }
