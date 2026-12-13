@@ -57,7 +57,7 @@ export const content = {
     about: {
       eyebrow: 'من نحن',
       title: 'لسنا وسيطًا ولا منصة.. نحن شريك نقل.',
-      body: 'شركة مصرية متخصصة في نقل الحاويات للشركات. أسطولنا مملوك بالكامل، وسائقونا موظفون لدينا، وغرفة التحكم تتابع كل رحلة. الشركة التي تتعاقد معها هي التي تنفّذ الشحنة.. دون سلاسل مقاولين، ولا طرف ثانٍ تسأله عن حاويتك. ولأن الأسطول مملوك لنا بالكامل، تعتمد علينا شركات شحن ووسطاء كذراع تنفيذ لعملائهم.',
+      body: 'MMB Logistics شركة مصرية متخصّصة في نقل الحاويات بين الشركات (B2B)، تأسّست لتُقدّم الموثوقية والشفافية التي تحتاجها سلاسل الإمداد الحديثة.\nنُشغّل أسطولًا مملوكًا بالكامل، مُجهَّزًا بأنظمة تتبّع GPS لحظية وتغطية تأمينية شاملة، ويقوده سائقون موظّفون لدينا ومُدرَّبون وفق معاييرنا.\nكل شحنة تُتابَع من غرفة تحكّمنا على مدار الساعة، بعقد خدمة واضح (SLA) تعرف فيه مسبقًا ما ستحصل عليه.\nنخدم شركات الشحن، والمصانع، والمصدّرين، ومزوّدي الخدمات اللوجستية (3PLs) عبر أهم محاور الشحن في مصر — ونعمل كذراع تنفيذ لعدد منهم بفضل الأسطول المملوك بالكامل.',
       link: 'تعرّف علينا أكثر',
     },
     services: {
@@ -231,7 +231,7 @@ export const content = {
     about: {
       eyebrow: 'Who we are',
       title: 'Not a broker. A transport partner.',
-      body: "An Egyptian company that moves containers for businesses. Our trucks. Our drivers. Our control room, watching every trip. The company you book is the company that runs the shipment — no contractor chains, no third party to call about your cargo. And because the fleet is ours, freight companies and brokers rely on us as their trucking arm too.",
+      body: "MMB Logistics is an Egyptian B2B container transportation company built to deliver the reliability and transparency modern supply chains demand.\nWe operate a fully company-owned fleet, equipped with real-time GPS and comprehensive insurance, driven by in-house drivers trained to our standards.\nEvery shipment is watched 24/7 from our control room, under a written SLA that tells you exactly what you're getting.\nWe serve freight forwarders, manufacturers, exporters and 3PLs across Egypt's major freight corridors — and act as the trucking arm for several of them, thanks to our fully-owned fleet.",
       link: 'More about us',
     },
     services: {
