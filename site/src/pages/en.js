@@ -146,6 +146,24 @@ body: "MMB Logistics is an Egyptian B2B container transportation company built t
 
 '/industries': { meta: 'Industries', blocks: [
 { type: 'hero', eyebrow: 'Industries we serve', title: 'Every business moves differently.\nWe get yours.', body: 'At MMB Logistics, we work with businesses only (B2B).\nWhether you move containers for your clients, your factory, or your exports — we have a setup built around how you operate, on a fleet we own end-to-end.' },
+    { type: 'challenge',
+      marketTag: 'In the market',
+      marketTitle: 'Every business — and its own set of surprises.',
+      marketBody: "The exporter races the vessel cut-off. The manufacturer fears a stopped line. The importer pays demurrage they never budgeted for. The forwarder takes an angry call from a client.\nDifferent scenes — one cause: a carrier you can't locate right now.",
+      mmbTag: 'With MMB',
+      mmbTitle: 'A solution shaped per industry — built on the same foundation.',
+      mmbBody: "We study how you actually operate before the first trip, and design execution around your rhythm and priorities.\nBut the foundation never changes: owned fleet, live tracking, full insurance, SLA contract.\nThat's how you get a setup that understands your sector — without compromising on the standard."
+    },
+    { type: 'usps',
+      eyebrow: 'The four pillars',
+      title: 'Why businesses across every sector choose us.',
+      items: [
+        ['Owned fleet', "Every truck registered to MMB. Every driver on our payroll.\nWe don't subcontract, we don't rent — so the standard is identical, whatever your sector.", 'fleet'],
+        ['Live tracking', "A client portal we run ourselves, GPS on every vehicle.\nYou see your shipment minute by minute — and answer your client before they ask.", 'gps'],
+        ['Full insurance', 'Truck, cargo and driver — comprehensive cover on every trip.\nIn a market that ignores the risk, we carry it for you.', 'shield'],
+        ['SLA contract', 'A written Service Level Agreement, signed before the first trip.\nWindows, measurable KPIs, no surprise invoices — because commitment is measured, not spoken.', 'sla'],
+      ]
+    },
     { type: 'links', title: 'Choose your business', items: [
       ['Freight Forwarders', '"Your client asks where it is?"', '/industries/freight-forwarders'],
       ['3PL & Logistics', '"Need capacity you can count on?"', '/industries/3pl'],
@@ -220,6 +238,24 @@ indCta,
 
   '/insights': { meta: 'Insights', blocks: [
     { type: 'hero', eyebrow: 'Insights', title: 'Know the road.\nBefore you ship.', body: "Practical guides from MMB Logistics for anyone moving containers in Egypt.\nCutting demurrage, choosing a trucking partner, reading your contract.\nFrom people who live on the road every day." },
+    { type: 'challenge',
+      marketTag: 'In the market',
+      marketTitle: 'Every day.. a question, and a decision that costs.',
+      marketBody: "Between '20ft or 40ft?', 'How do I avoid demurrage?' and 'What's the difference between a subcontractor and an owned-fleet carrier?' — businesses make decisions that cost them thousands every year.\nBecause the information was incomplete.. or arrived after the invoice.",
+      mmbTag: 'With MMB',
+      mmbTitle: 'We share what we know — from the road, not from the books.',
+      mmbBody: "We publish a practical guide every month, written by our own team from real shipments.\nFrom port procedures to SLA clauses, every piece answers one real question — the kind our clients actually ask.\nBecause a market that understands more.. gets better service."
+    },
+    { type: 'usps',
+      eyebrow: 'What we write about',
+      title: "Knowledge that saves you money — and time.",
+      items: [
+        ['Guides', 'Step-by-step walkthroughs of everything container-related.\nFrom port pick-up to factory delivery — in plain language, no insider jargon.', 'sla'],
+        ['Ports & Customs', "Everything you need on demurrage, cut-off windows, and customs procedures.\nDetails from the field, not from the official brochure.", 'shield'],
+        ['Contracts & Costs', "How to read a transport contract, which clauses to insist on.\nAnd where the hidden costs quietly get added to your invoice.", 'gps'],
+        ['Transport Tech', "Clear explanations of tracking systems, client portals, and API feeds.\nSo you choose the provider that serves your business — not the one that dazzles your eye.", 'fleet'],
+      ]
+    },
     { type: 'posts', cats: ['All', 'Guides', 'Ports & Customs', 'Contracts & Costs', 'Transport Tech', 'MMB News'], read: 'Read', items: [
       ['Contracts & Costs', '7 questions to ask any trucking company before you sign', '/insights/7-questions'],
       ['Guides', 'Port-to-factory container transport: a step-by-step guide'],

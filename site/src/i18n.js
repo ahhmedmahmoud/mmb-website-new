@@ -187,7 +187,8 @@ export const content = {
       or: 'أو اتصل بنا على',
     },
     footer: {
-      slogan: 'الطريق نحفظه ونحميه',
+      slogan: 'الطريق نحفظه ونحميه.',
+      tagline: 'شريك النقل B2B الأكثر التزامًا في مصر.\nأسطول مملوك، تتبّع لحظي، وعقد SLA مكتوب — على كل رحلة.',
       address: 'القطاع العاشر، شارع إبراهيم الدويني، بلوك ٣ قطعة ٦٤، الدور الأرضي، المعادي، القاهرة',
       rights: '© ٢٠٢٦ MMB for Logistics. جميع الحقوق محفوظة.',
       links: 'روابط', contact: 'تواصل',
@@ -378,6 +379,7 @@ export const content = {
     },
     footer: {
       slogan: 'We know the road.',
+      tagline: "Egypt's most committed B2B transport partner.\nOwned fleet, live tracking, and a written SLA — on every trip.",
       address: '10th Sector, Ibrahim El-Dowiny St., Block 3, Plot 64, Ground Floor, Maadi, Cairo',
       rights: '© 2026 MMB for Logistics. All rights reserved.',
       links: 'Links', contact: 'Contact',

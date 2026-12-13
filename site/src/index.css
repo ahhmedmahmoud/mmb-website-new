@@ -1156,3 +1156,6 @@ html[lang='ar'] .fr-h { font-weight: 900; line-height: 1.25; }
 .about-grid .lead + .lead { margin-top: 16px; }
 .about-grid .lead strong { color: var(--text); font-weight: 800; }
 
+
+/* Footer tagline — MMB leader position line */
+.foot-tagline { color: var(--text-2); font-size: 14px; line-height: 1.65; margin-top: 10px; max-width: 340px; white-space: pre-line; }

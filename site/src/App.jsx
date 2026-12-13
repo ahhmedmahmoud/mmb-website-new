@@ -577,6 +577,7 @@ function Footer({ t, theme }) {
         <div>
           <Logo theme={theme} className="foot-logo" />
           <p className="foot-slogan">{f.slogan}</p>
+          {f.tagline && <p className="foot-tagline">{f.tagline}</p>}
         </div>
         <div>
           <h4>{f.links}</h4>
