@@ -54,11 +54,11 @@
   color-scheme: dark;
 }
 :root {
-  --ff-ar: 'Cairo', system-ui, sans-serif;
-  --ff-en: 'Inter', 'Cairo', system-ui, sans-serif;
-  /* Editorial display fonts for massive cinematic headlines */
-  --ff-ar-display: 'IBM Plex Sans Arabic', 'Cairo', system-ui, sans-serif;
-  --ff-en-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --ff-ar: 'Cairo', 'TT Hoves Pro', system-ui, sans-serif;
+  --ff-en: 'TT Hoves Pro', 'Cairo', system-ui, sans-serif;
+  /* Brand display fonts — use TT Hoves Pro for the cinematic headlines */
+  --ff-ar-display: 'Cairo', 'TT Hoves Pro', system-ui, sans-serif;
+  --ff-en-display: 'TT Hoves Pro', 'Cairo', system-ui, sans-serif;
   --ff-mono: 'JetBrains Mono', ui-monospace, monospace;
   --pad: clamp(16px, 4vw, 56px);
   --max: 1440px;
@@ -85,6 +85,7 @@ html[lang='en'] { --ff-display: var(--ff-en-display); }
 }
 html[lang='ar'] .display, html[lang='ar'] .h-mega, html[lang='ar'] .h-huge {
   letter-spacing: -0.01em;
+  font-weight: 900;
 }
 .h-mega { font-size: clamp(56px, 12vw, 200px); }
 .h-huge { font-size: clamp(44px, 8vw, 128px); }
@@ -313,7 +314,7 @@ html[dir='ltr'] .hero-shade { background: linear-gradient(180deg, var(--bg) 0%, 
   text-wrap: balance;
 }
 html[lang='en'] .hero-title { max-width: 16ch; }
-html[lang='ar'] .hero-title { line-height: 1.08; letter-spacing: -.01em; font-weight: 700; max-width: 14ch; }
+html[lang='ar'] .hero-title { line-height: 1.04; letter-spacing: -.015em; font-weight: 900; max-width: 14ch; }
 .hero-title .line { display: block; overflow-y: clip; overflow-x: visible; padding-bottom: .06em; }
 .hero-title .line > span { display: block; }
 @media (min-width: 700px) { .hero-title .line > span { white-space: nowrap; } }

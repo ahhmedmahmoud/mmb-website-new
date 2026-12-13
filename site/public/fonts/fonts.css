@@ -1,0 +1,54 @@
+/* ============ MMB Self-hosted Brand Fonts ============ */
+
+/* TT Hoves Pro Trial — English display + body */
+@font-face {
+  font-family: 'TT Hoves Pro';
+  src: url('/fonts/tt-hoves-pro/TT%20Hoves%20Pro%20Trial%20Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'TT Hoves Pro';
+  src: url('/fonts/tt-hoves-pro/TT%20Hoves%20Pro%20Trial%20Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'TT Hoves Pro';
+  src: url('/fonts/tt-hoves-pro/TT%20Hoves%20Pro%20Trial%20DemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'TT Hoves Pro';
+  src: url('/fonts/tt-hoves-pro/TT%20Hoves%20Pro%20Trial%20Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'TT Hoves Pro';
+  src: url('/fonts/tt-hoves-pro/TT%20Hoves%20Pro%20Trial%20ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'TT Hoves Pro';
+  src: url('/fonts/tt-hoves-pro/TT%20Hoves%20Pro%20Trial%20Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Cairo — Arabic body + display (variable font) */
+@font-face {
+  font-family: 'Cairo';
+  src: url('/fonts/cairo/Cairo-VariableFont_slnt,wght.ttf') format('truetype-variations');
+  font-weight: 200 1000;
+  font-style: normal;
+  font-display: swap;
+}
