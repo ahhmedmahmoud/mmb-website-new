@@ -95,10 +95,10 @@ body: "MMB Logistics is an Egyptian B2B container transportation company built t
         "Our model is simple:\nown the assets, manage the people, and leverage technology — so our clients never have to worry about subcontractor no-shows, missing tracking data, or unprotected cargo.",
         "We are not a marketplace.\nWe are not a broker.\nWe are a dedicated, professional transportation partner."
       ]},
-    { type: 'statement', eyebrow: 'Our mission',
-      text: "To set a new operational standard for container trucking in Egypt — where real-time tracking, full insurance, and contractual service levels are the baseline, not a premium." },
-    { type: 'statement', eyebrow: 'Our vision',
-      text: "To become Egypt's most reliable and modern B2B container transportation partner — delivering consistency, transparency, and technology-backed logistics to every client we serve." },
+    { type: 'cards', eyebrow: 'Mission & vision', title: "Where we're headed.", cols: 2, items: [
+      ['Our mission', 'To set a new operational standard for container trucking in Egypt — where real-time tracking, full insurance, and contractual service levels are the baseline, not a premium.'],
+      ['Our vision', "To become Egypt's most reliable and modern B2B container transportation partner — delivering consistency, transparency, and technology-backed logistics to every client we serve."],
+    ]},
 { type: 'cards', eyebrow: 'Focus & coverage', title: 'Exclusively B2B.\nBuilt for Egypt\'s freight corridors.', cols: 2, items: [
 ['Our focus', 'Exclusively B2B.\nWe serve freight forwarders, 3PLs, manufacturers, and exporters who need a formal, insured, and trackable transportation partner.'],
 ['Our coverage', "Operating across Egypt's major logistics corridors, ports, and industrial zones — with a growing network supporting nationwide freight operations."],
