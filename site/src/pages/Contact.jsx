@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Eyebrow, Arrow, Chevrons, ease } from '../ui'
+import { submitLead } from '../lib/lead'
 
 const STEP1 = ['service', 'size', 'from', 'to', 'volume']
 const STEP2 = ['name', 'company', 'biz', 'phone', 'email']
@@ -12,6 +13,7 @@ export default function ContactPage({ data }) {
   const [v, setV] = useState({})
   const [touched, setTouched] = useState({})
   const [status, setStatus] = useState('idle')
+  const [hp, setHp] = useState('')
 
   const set = (k) => (e) => setV({ ...v, [k]: e.target.value })
   const errOf = (k) => {
@@ -28,12 +30,16 @@ export default function ContactPage({ data }) {
     return !bad
   }
   const next = () => { if (check(STEP1)) setStep(1) }
-  const submit = (e) => {
+  const submit = async (e) => {
     e.preventDefault()
     if (!check(STEP2)) return
     setStatus('sending')
-    // TODO: connect to email/CRM endpoint once the client confirms where leads go.
-    setTimeout(() => setStatus('done'), 900)
+    try {
+      await submitLead({ type: 'quote', website: hp, ...v })
+      setStatus('done')
+    } catch {
+      setStatus('error')
+    }
   }
 
   const err = ({ k }) => (touched[k] && errOf(k) ? <span className="f-err" id={`e-${k}`} role="alert">{errOf(k)}</span> : null)
@@ -113,6 +119,10 @@ export default function ContactPage({ data }) {
                           <label htmlFor="f-notes">{f.notes[0]}</label>
                           <textarea id="f-notes" rows="3" value={v.notes || ''} onChange={set('notes')} />
                         </div>
+                        <label className="hp" aria-hidden="true">
+                          <input tabIndex={-1} autoComplete="off" value={hp} onChange={(e) => setHp(e.target.value)} />
+                        </label>
+                        {status === 'error' && <p className="f-err f-full" role="alert">{c.err.send}</p>}
                         <div className="f-actions f-full">
                           <button type="button" className="btn btn-ghost" onClick={() => setStep(0)}>{c.prev}</button>
                           <button className="btn btn-y" disabled={status === 'sending'}>{status === 'sending' ? c.sending : c.send}<Arrow /></button>
@@ -144,7 +154,7 @@ export default function ContactPage({ data }) {
             <iframe className="map-embed" title="MMB — Maadi, Cairo" loading="lazy" src="https://www.google.com/maps?q=Maadi,+Cairo,+Egypt&output=embed" />
           </div>
           <div className="side-box other">
-            {c.other.map(([k, d]) => <p key={k}><span>{k}</span><a href={d.includes('@') ? `mailto:${d}` : '#'}>{d}</a></p>)}
+            {c.other.map(([k, d]) => <p key={k}><span>{k}</span><a href={d.includes('@') ? `mailto:${d}` : '/contact'}>{d}</a></p>)}
           </div>
         </aside>
       </div>

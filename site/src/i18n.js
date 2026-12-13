@@ -64,8 +64,9 @@ export const content = {
       eyebrow: 'خدماتنا',
       title: 'كل ما تحتاجه حاويتك.. من التحميل حتى التسليم.',
       items: [
-        ['نقل الحاويات', 'من الرصيف إلى باب منشأتك، ومن منشأتك إلى الرصيف. ٢٠ و٤٠ قدم FCL.'],
-        ['أسطول مخصص', 'لديك شحنات أسبوعية؟ نخصص شاحنات تحت تصرفك، بأولوية في الجدولة.'],
+        ['نقل الحاويات الجافة', 'من الرصيف إلى باب منشأتك، ومن منشأتك إلى الرصيف. ٢٠ و٤٠ قدم FCL.'],
+        ['النقل المبرّد (Reefer)', 'مقطورات برّاد ١٣.٦٠ م للشحنات المبرّدة والمجمّدة بدرجات حرارة مضبوطة.'],
+        ['أسطول مخصص', 'لديك شحنات أسبوعية؟ نحتفظ بشاحنات نشغّلها بأنفسنا لخدمتك بأولوية في الجدولة.'],
         ['التتبّع وبوابة العميل', 'شاشة واحدة لجميع شحناتك: موقعها، حالتها، تقاريرها، وربط مباشر بنظامك.'],
         ['النقل المؤمَّن', 'الشاحنة والشحنة والسائق، جميعها مغطاة بالتأمين. وتغطية إضافية للبضائع عالية القيمة.'],
         ['النقل بعقود SLA', 'مواعيد مكتوبة، ومعايير نقيسها معك، وبنود ثابتة من رحلة إلى أخرى.'],
@@ -237,8 +238,9 @@ export const content = {
       eyebrow: 'Services',
       title: 'Everything your container needs — from pickup to delivery.',
       items: [
-        ['Container Transportation', 'Port to your door, and your door to port. 20ft and 40ft FCL.'],
-        ['Dedicated Fleet', 'Shipping every week? We reserve trucks for you, with priority scheduling.'],
+        ['Dry Container Transport', 'Port to your door, and your door to port. 20ft and 40ft FCL.'],
+        ['Reefer Transport', '13.60 m refrigerated trailers for chilled and frozen cargo at controlled temperatures.'],
+        ['Dedicated Fleet', 'Weekly shipments? We keep trucks running under our control, serving you at priority.'],
         ['GPS Tracking & Portal', 'One screen for every shipment: location, status, reports, and a direct feed into your system.'],
         ['Insured Transportation', 'Truck, cargo and driver are covered. Extra cover for high-value shipments.'],
         ['SLA-Based Transport', 'Written times, measurable standards, and terms that do not shift from one trip to the next.'],

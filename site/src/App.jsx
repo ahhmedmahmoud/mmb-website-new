@@ -9,9 +9,11 @@ const Blocks = lazy(() => import('./pages/Blocks'))
 import pagesAr from './pages/ar'
 import pagesEn from './pages/en'
 import { LangContext, content } from './i18n'
+import { applySeo } from './seo'
 
 const SVC = ['/services/container-transportation', '/services/dedicated-fleet', '/services/gps-tracking', '/services/insured-transportation', '/services/sla-transport', '/services/cross-border', '/services/logistics-consulting']
-const IND = ['/industries/freight-forwarders', '/industries/3pl', '/industries/importers', '/industries/manufacturers', '/industries/fmcg', '/industries/3pl']
+const IND = ['/industries/freight-forwarders', '/industries/3pl', '/industries/importers', '/industries/manufacturers', '/industries/fmcg', '/industries/warehousing']
+const INSIGHTS = ['/insights/port-to-factory', '/insights/20-vs-40', '/insights/7-questions']
 
 function Header({ t, lang, setLang, theme, setTheme }) {
   const [open, setOpen] = useState(false)
@@ -534,7 +536,7 @@ function Insights({ t }) {
         <div className="posts">
           {s.items.map(([c, k], i) => (
             <Reveal key={k} i={i}>
-              <Link to={i === 2 ? '/insights/7-questions' : '/insights'} className="post">
+              <Link to={INSIGHTS[i]} className="post">
                 <div className={`post-img c${i}`}><Icon name={covers[i]} size={120} /></div>
                 <span className="post-cat">{c}</span>
                 <h3>{k}</h3>
@@ -589,9 +591,6 @@ function Footer({ t, theme }) {
       </div>
       <div className="container foot-bottom">
         <span>{f.rights}</span>
-        <span className="socials">
-          <a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="TikTok">tt</a>
-        </span>
       </div>
     </footer>
   )
@@ -621,9 +620,6 @@ function Home({ t, lang, theme }) {
 
 function InnerPage({ data, path }) {
   const page = data[path]
-  useEffect(() => {
-    document.title = page ? `${page.meta} | MMB for Logistics` : 'MMB for Logistics'
-  }, [page])
   if (!page) {
     return (
       <section className="p-hero">
@@ -648,7 +644,7 @@ function Shell({ lang, setLang, theme, setTheme }) {
   useEffect(() => {
     if (hash) document.querySelector(hash)?.scrollIntoView()
     else window.__lenis ? window.__lenis.scrollTo(0, { immediate: true }) : window.scrollTo(0, 0)
-    if (pathname === '/') document.title = 'MMB for Logistics | ' + (lang === 'ar' ? 'نقل حاويات ٢٠ و٤٠ قدم بأسطول مملوك' : '20/40ft container transport, owned fleet')
+    applySeo(pathname.replace(/\/$/, '') || '/', lang)
   }, [pathname, hash, lang])
 
   return (

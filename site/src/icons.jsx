@@ -258,7 +258,7 @@ export const ICONS = {
   compare: ['network', 'noTruck', 'mmb'],
   why: ['mmb', 'eye', 'shield', 'sla', 'target', 'api', 'shield'],
   industries: ['globe', 'warehouse', 'shipIn', 'factory', 'basket', 'warehouse'],
-  industryPages: ['globe', 'warehouse', 'shipIn', 'shipOut', 'factory', 'basket'],
+  industryPages: ['globe', 'warehouse', 'shipIn', 'shipOut', 'factory', 'basket', 'warehouse'],
   steps: ['phone', 'sla', 'pickup', 'pin'],
   stats: ['mmb', 'gps', 'container', 'sla'],
 }

@@ -27,7 +27,7 @@ export default {
     { type: 'problem', text: "The container's cleared, and the truck is still \"on its way.\" Every hour costs you demurrage, and your production line is waiting." },
     { type: 'cards', eyebrow: 'How we solve it', title: 'No more "the truck is on its way."', items: [['We book ahead', 'Send us the container details and pickup is planned.'], ["Our truck, not a contractor's", 'No driver jumping to a better job.'], ['Watched all the way', 'A coordinator stays on it until delivery.']] },
     { type: 'checks', title: 'What you get', items: ['20/40ft FCL', 'Port ↔ factory', 'Factory ↔ warehouse', 'Empty return', 'GPS tracking', 'Insurance'], fits: 'Importers, exporters, manufacturers, forwarders' },
-    { type: 'faq', items: [['Do you move reefers?', 'Yes. We run 13.60 m reefer trailers for chilled and frozen cargo. Tell us your temperature range and route — we\'ll confirm.'], ['Do you handle loose cargo or LCL?', 'No, we handle full container loads only.'], ['Which areas do you cover?', "Egypt's key port and industrial corridors, and growing. Tell us your route and we'll confirm."]] },
+    { type: 'faq', items: [['Do you move reefers?', 'Yes. We run 13.60 m reefer trailers for chilled and frozen cargo as part of our dedicated Reefer service.'], ['Do you handle loose cargo or LCL?', 'No, we handle full container loads only.'], ['Which areas do you cover?', "Egypt's key port and industrial corridors, and growing. Tell us your route and we'll confirm."]] },
     quote,
   ] },
 
@@ -86,16 +86,36 @@ export default {
   ] },
 
   '/about': { meta: 'About', blocks: [
-    { type: 'hero', eyebrow: 'About MMB', title: 'We started from the problem, not the market.', body: 'We watched forwarders lose clients over no-show trucks and factories pay demurrage on containers stuck at the quay. So we built a container transport company the way it should be: our trucks, our drivers, and technology that keeps everything in plain sight.' },
-    { type: 'split', eyebrow: 'Our story', title: 'Plenty of trucks. Nobody accountable.', body: ["Container trucking in Egypt runs mostly on contractors and independent trucks. The truck isn't owned by the person you hired, the driver doesn't work for them, and when something goes wrong, everyone points elsewhere.", 'We chose the harder road: own every truck we run, hire and manage every driver ourselves, put GPS on every truck and insure every trip. Not to be "different" — because it\'s the only way we can say "we\'re responsible" and mean it.'] },
-    { type: 'cards', eyebrow: 'Mission & vision', title: "Where we're headed.", cols: 2, items: [['Mission', 'To be the container transport partner Egyptian businesses rely on: consistent, transparent and technology-backed on every trip.'], ['Vision', "To become Egypt's most reliable and modern B2B transport partner — in a market where tracking, insurance and clear contracts are the baseline, not a premium."]] },
-    { type: 'cards', eyebrow: 'Our persona', title: 'Clear. Direct. Warm.', cols: 3, items: [['Confident, not loud', 'Better proof, not bigger promises.'], ['Practical', 'Our trucks, our drivers, our control room.'], ['Transparent', 'Real screens, real workflows.'], ['Human', 'The team behind every trip.'], ['Dependable', 'Insured cargo, followed 24/7.']] },
+    { type: 'hero', eyebrow: 'About us',
+      title: 'MMB.\nThe container transport partner you can count on.',
+      body: 'MMB is an Egyptian company dedicated to container transport for businesses.\nWe own the fleet.\nWe run a control room that never sleeps.\nAnd we sign contracts with clear commitments for every trip.' },
+    { type: 'split', eyebrow: 'The challenge & our answer',
+      title: 'In a market where responsibility scatters.. we unify it.',
+      body: [
+        "In Egypt's market, a container typically passes through a contractor's hand, then a driver nobody knows, then a third party who may or may not answer your call.\nWhen things go wrong, everyone scatters.",
+        "At MMB, we've unified that chain into one accountable party.\nThe truck is ours.\nThe driver is our employee.\nThe monitoring runs from our control room.\nThe commitment is in a contract we sign with you.\n\nThat principle is what our six services are built on."
+      ]},
+    { type: 'statement', eyebrow: 'Our mission',
+      text: "To lead Egypt's container transport market to a new standard:\nwritten commitments.\nFull operational transparency.\nAnd service that doesn't vary from one trip to the next." },
+    { type: 'statement', eyebrow: 'Our vision',
+      text: 'That every container in Egypt — dry or reefer, one-off or on a dedicated fleet, domestic or cross-border — arrives insured, tracked and covered by a clear contract.\nThat is the baseline we aim to make standard — not the exception.' },
+    { type: 'cards', eyebrow: 'Our values', title: 'Five principles that shape every decision.', cols: 3, items: [
+      ['Full ownership', 'We own the truck.\nWe employ the driver.\nWe run the control room.\nEverything is in our hands — so your container arrives on our full responsibility.'],
+      ['Transparency', 'Our screens are open to our clients.\nLive tracking.\nRegular reports.\nData that reaches you before you ask.'],
+      ['Commitment', 'A written SLA that spells out what we deliver.\nA clear clause for every detail.\nNo surprise invoices.'],
+      ['Protection', 'Full insurance on truck, cargo and driver.\nThe risk the market ignores.. we carry it.'],
+      ['Responsiveness', "A team watching your shipment while you sleep.\nAny issue reaches you before you ask."],
+    ]},
+    { type: 'cards', eyebrow: 'What we offer', title: 'Six services. One standard.', cols: 3, items: [
+      ['Dry container transport', '20ft & 40ft FCL.\nFrom port to your facility, and back.'],
+      ['Reefer transport', '13.60 m refrigerated trailers.\nFor temperature-controlled cargo.'],
+      ['Dedicated fleet', 'Trucks we keep running for your weekly shipments at priority.\nUnder our control, to our standards.'],
+      ['Cross-border transport', 'To Saudi Arabia and regional markets.\nWith customs clearance included.'],
+      ['Tracking & client portal', 'One screen for all your shipments.\nWith an API into your system.'],
+      ['Logistics consulting', 'We study your transport operations with data.\nAnd propose a leaner model.'],
+    ]},
     { type: 'table', eyebrow: "How we're built differently", title: 'Not a platform. Not a broker. We are the fleet.', head: ['', 'Broker / Platform', 'Contractor', 'MMB'], rows: [['Who owns the truck?', 'Someone else', 'Him or his network', 'Us'], ['Who manages the driver?', 'No one directly', 'Sometimes', 'Us'], ['GPS tracking', 'Depends', 'Rarely', 'Every truck'], ['Insurance', 'Varies', 'Partial or none', 'Full'], ['SLA contract', 'Sometimes', 'No', 'Always']] },
-    { type: 'split', eyebrow: 'Our people', title: 'Behind every truck, people who know the job.', body: ['From the operations team watching every trip to the drivers we select and train ourselves. Our drivers aren\'t "a truck passing through" — they\'re part of the company, with a path to grow.'] },
-    { type: 'quote', text: "We're not the biggest trucking company in Egypt — yet. But we intend to be the one you can count on most.", by: 'Nader Omran, Managing Director & Founder' },
-    { type: 'cards', eyebrow: 'Leadership', title: 'The person who signs the contract is the one who delivers on it.', cols: 2, items: [['Nader Omran — MD & Founder', 'Leads MMB operations since its founding in 2025. Personally handles key enterprise accounts, approves strategic contracts, and sets the quality bar.'], ['Operating team', 'Operations, fleet, and control room leads working to expand capacity without compromising service standards.']] },
-    { type: 'timeline', eyebrow: 'Just getting started', title: 'Growing step by step — so every step is solid.', body: "We started with Egypt's key port and industrial corridors, and we're expanding into new routes and services as our clients need them. We won't enter a region until we can serve it to the same standard.", items: [['Today', 'Dry 20/40ft containers, 13.60 m reefer + curtainsider trailers, cross-border to KSA, and logistics consulting'], ['Next', 'New corridors, storage solutions, and expanded regional reefer transport']] },
-    { type: 'cta', title: "Want to know if we fit your operation? Let's talk.", button: 'Request a Quote', href: '/contact' },
+    { type: 'cta', title: "Container transport your business deserves.\nStart a conversation today.", button: 'Request a Quote', href: '/contact' },
   ] },
 
   '/industries': { meta: 'Industries', blocks: [

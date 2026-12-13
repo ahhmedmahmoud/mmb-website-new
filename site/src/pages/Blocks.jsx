@@ -7,6 +7,7 @@ import { Icon, ICONS } from '../icons'
 import { TruckStageView, Count, ContainerShowcase } from '../components'
 import { content } from '../i18n'
 import { useLang } from '../i18n'
+import { submitLead } from '../lib/lead'
 
 const KEYS = [
   [/GPS|تتبّع|لايف|Live|location|مكان|Track/i, 'gps'], [/تأمين|Insur|أمان|Safety|cover/i, 'shield'],
@@ -250,11 +251,17 @@ function Timeline({ b }) {
 }
 
 function Statement({ b }) {
+  const lines = (b.text || '').split('\n')
   return (
     <section className="statement">
       <div className="container st-inner">
-        <Reveal as="p" className="st-note">{b.note}</Reveal>
-        <Reveal as="p" className="st-text" i={1}>{b.text}</Reveal>
+        {b.eyebrow && <Reveal><p className="eyebrow"><Chevrons />{b.eyebrow}</p></Reveal>}
+        {b.note && <Reveal as="p" className="st-note">{b.note}</Reveal>}
+        <Reveal as="p" className="st-text" i={1}>
+          {lines.map((ln, i) => (
+            <span key={i} style={{ display: 'block' }}>{ln}</span>
+          ))}
+        </Reveal>
         {b.link && <Reveal i={2}><Link to={b.link[1]} className="link">{b.link[0]}<Arrow /></Link></Reveal>}
       </div>
     </section>
@@ -350,19 +357,33 @@ function Posts({ b }) {
 
 function Newsletter({ b }) {
   const [email, setEmail] = useState('')
-  const [done, setDone] = useState(false)
+  const [hp, setHp] = useState('')
+  const [state, setState] = useState('idle')
   const valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+  const submit = async (e) => {
+    e.preventDefault()
+    if (!valid) return
+    setState('sending')
+    try {
+      await submitLead({ type: 'newsletter', email, website: hp })
+      setState('done')
+    } catch {
+      setState('fail')
+    }
+  }
   return (
     <section className="newsletter">
       <div className="container nl-inner">
         <Reveal as="h2" className="h3-title">{b.title}</Reveal>
-        {done ? <p className="nl-ok" role="status">{b.ok}</p> : (
-          <form className="nl-form" onSubmit={(e) => { e.preventDefault(); if (valid) setDone(true) }}>
+        {state === 'done' ? <p className="nl-ok" role="status">{b.ok}</p> : (
+          <form className="nl-form" onSubmit={submit}>
             <label className="sr-only" htmlFor="nl">{b.ph}</label>
-            <input id="nl" type="email" dir="ltr" placeholder={b.ph} value={email} onChange={(e) => setEmail(e.target.value)} required />
-            <button className="btn btn-y" disabled={!valid}>{b.btn}</button>
+            <input id="nl" type="email" dir="ltr" placeholder={b.ph} value={email} onChange={(e) => { setEmail(e.target.value); if (state === 'fail') setState('idle') }} required />
+            <label className="hp" aria-hidden="true"><input tabIndex={-1} autoComplete="off" value={hp} onChange={(e) => setHp(e.target.value)} /></label>
+            <button className="btn btn-y" disabled={!valid || state === 'sending'}>{state === 'sending' ? '…' : b.btn}</button>
           </form>
         )}
+        {state === 'fail' && <p className="f-err" role="alert">{b.fail}</p>}
         <p className="nl-note">{b.note}</p>
       </div>
     </section>
