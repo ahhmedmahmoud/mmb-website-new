@@ -94,16 +94,32 @@ export const content = {
         ['تصدير', 'منشأة ← ميناء', 'ننقل حاويات التصدير من موقع التعبئة إلى الميناء قبل موعد الـ Cut-off، أو عبر الحدود إلى الأسواق الإقليمية.'],
       ],
     },
-    team: {
-      eyebrow: 'فريق التشغيل والمتابعة',
-      title: 'الفريق الذي يقف وراء كل رحلة.',
-      body: 'التقنية وحدها لا تكفي. من غرفة تحكم تعمل ٢٤ ساعة، يتابع فريقنا كل شاحنة وكل شحنة، ويتدخل قبل أن تتحول الملاحظة إلى مشكلة، ويُبقيك على اطلاع.. دون أن تضطر للسؤال.',
-      items: [
-        ['غرفة التحكم ٢٤/٧', 'نرى كل شاحنة وكل شحنة لحظة بلحظة، ليلًا ونهارًا.', 'eye'],
-        ['سائقون مدرَّبون', 'نختارهم ونؤهلهم ونتابع أداءهم بأنفسنا.', 'wheel'],
-        ['مدير حساب مخصص', 'جهة اتصال واحدة مسؤولة عن أعمالك.', 'handshake'],
-        ['إنذار مبكر', 'إخطار مسبق بأي تأخير محتمل قبل أن تسأل.', 'bolt'],
-      ],
+    fleetRoom: {
+      eyebrow: 'الأسطول وغرفة التحكم',
+      title: 'أسطولنا.. وعيوننا على الطريق.',
+      body: 'شاحنات مملوكة بالكامل، مجهّزة بنظام تتبّع GPS، وتُتابَع من غرفة تحكم لا تنام. فريق عملياتنا يرى موقع كل شاحنة وحالة كل شحنة، لحظة بلحظة.',
+      fleet: {
+        heading: 'الأسطول',
+        intro: 'شاحنات تراكتور مملوكة بالكامل، مع نوعين من المقطورات لتغطية جميع أنواع الشحنات.',
+        items: [
+          ['براد (Reefer) 13.60 م', 'للشحنات المبرّدة والمجمّدة بدرجات حرارة مضبوطة.', 'shield'],
+          ['ستائرية (Curtainsider) 13.60 م', 'للشحنات الجافة ذات التحميل الجانبي السريع.', 'container'],
+          ['صيانة داخلية', 'ورشة ومتابعة فنية تحافظ على الأسطول في أعلى جاهزية.', 'wrench'],
+        ],
+        stat: ['١٠٠٪', 'أسطول مملوك', '— صفر شاحنات مقاول من الباطن'],
+      },
+      room: {
+        heading: 'غرفة التحكم',
+        intro: 'عمليات ٢٤/٧ يرصد فيها فريقنا كل شحنة ويتدخّل قبل تحوّل الملاحظة إلى مشكلة.',
+        items: [
+          ['متابعة ٢٤/٧', 'نرى كل شاحنة وكل شحنة لحظة بلحظة، ليلًا ونهارًا.', 'eye'],
+          ['سائقون مدرَّبون', 'نختارهم ونؤهّلهم ونتابع أداءهم بأنفسنا.', 'wheel'],
+          ['إنذار مبكر', 'إخطار مسبق بأي تأخير محتمل قبل أن تسأل عنه.', 'bolt'],
+          ['مدير حساب مخصّص', 'جهة اتصال واحدة مسؤولة عن أعمالك.', 'handshake'],
+        ],
+        stat: ['٢٤/٧', 'غرفة تحكم', '— فريق يرى شحنتك بينما تنام'],
+      },
+      cta: 'تابع الأسطول والتتبع',
     },
     containers: {
       eyebrow: 'الحاويات التي ننقلها',
@@ -251,16 +267,32 @@ export const content = {
         ['Export', 'Facility → Port', 'We move export containers from your loading site to port before cut-off, or across the border to regional markets.'],
       ],
     },
-    team: {
-      eyebrow: 'Operations & monitoring team',
-      title: 'The team behind every trip.',
-      body: 'Technology alone is not enough. From a 24-hour control room, our team follows every truck and every shipment, steps in before problems happen, and keeps you informed.',
-      items: [
-        ['24/7 control room', 'We follow every truck on the road, day and night.', 'eye'],
-        ['Trained drivers', 'Selected, trained and supervised by us.', 'wheel'],
-        ['Dedicated account manager', 'One accountable point of contact for your business.', 'handshake'],
-        ['Early warning', 'Notice of any likely delay before you have to ask.', 'bolt'],
-      ],
+    fleetRoom: {
+      eyebrow: 'Fleet & Control Room',
+      title: 'Our fleet. Our eyes on the road.',
+      body: 'Company-owned trucks, GPS-equipped, watched from a control room that never sleeps. Our operations team sees every truck and every shipment, in real time.',
+      fleet: {
+        heading: 'The Fleet',
+        intro: 'Owned tractor units with two trailer types, built to cover every kind of shipment.',
+        items: [
+          ['Reefer 13.60m', 'Temperature-controlled trailers for chilled and frozen loads.', 'shield'],
+          ['Curtainsider 13.60m', 'Dry-goods trailers with fast side-loading.', 'container'],
+          ['In-house maintenance', 'Workshop and technical team keeping the fleet road-ready.', 'wrench'],
+        ],
+        stat: ['100%', 'Owned fleet', '— zero sub-contractor trucks'],
+      },
+      room: {
+        heading: 'The Control Room',
+        intro: '24/7 operations desk tracking every shipment, stepping in before issues become problems.',
+        items: [
+          ['24/7 monitoring', 'Every truck and every shipment, day and night.', 'eye'],
+          ['Trained drivers', 'Selected, trained and supervised by us.', 'wheel'],
+          ['Early warning', 'Notice of any likely delay before you have to ask.', 'bolt'],
+          ['Dedicated account manager', 'One accountable point of contact for your business.', 'handshake'],
+        ],
+        stat: ['24/7', 'Control Room', '— a team watching while you sleep'],
+      },
+      cta: 'Explore fleet & tracking',
     },
     containers: {
       eyebrow: 'The containers we move',

@@ -255,25 +255,45 @@ function TwoWay({ t }) {
   )
 }
 
-function Team({ t }) {
-  const s = t.team
+function FleetControlRoom({ t }) {
+  const s = t.fleetRoom
   return (
-    <section className="section team">
-      <div className="container team-grid">
-        <div>
+    <section className="section fleet-room">
+      <div className="container">
+        <div className="sec-head">
           <Reveal><Eyebrow>{s.eyebrow}</Eyebrow></Reveal>
           <Reveal as="h2" className="h2" i={1}>{s.title}</Reveal>
           <Reveal as="p" className="lead" i={2}>{s.body}</Reveal>
         </div>
-        <div className="team-cards">
-          {s.items.map(([k, d, ic], i) => (
-            <Reveal key={k} i={i} className="team-card">
-              <span className="team-ico"><Icon name={ic} size={40} /></span>
-              <h3>{k}</h3>
-              <p>{d}</p>
+        <div className="fr-grid">
+          {[s.fleet, s.room].map((col, ci) => (
+            <Reveal as="div" i={ci} key={col.heading} className="fr-col">
+              <div className="fr-stat">
+                <span className="fr-stat-n mono">{col.stat[0]}</span>
+                <div>
+                  <b>{col.stat[1]}</b>
+                  <small>{col.stat[2]}</small>
+                </div>
+              </div>
+              <h3 className="fr-h">{col.heading}</h3>
+              <p className="fr-intro">{col.intro}</p>
+              <ul className="fr-list">
+                {col.items.map(([k, d, ic]) => (
+                  <li key={k} className="fr-item">
+                    <span className="fr-ico"><Icon name={ic} size={28} /></span>
+                    <div>
+                      <strong>{k}</strong>
+                      <span>{d}</span>
+                    </div>
+                  </li>
+                ))}
+              </ul>
             </Reveal>
           ))}
         </div>
+        <Reveal i={2} className="fr-cta">
+          <Link to="/fleet" className="btn btn-y">{s.cta}<Arrow /></Link>
+        </Reveal>
       </div>
     </section>
   )
@@ -581,18 +601,18 @@ function Home({ t, lang, theme }) {
   return (
     <>
       <Hero t={t} lang={lang} theme={theme} />
+      <About t={t} />
+      <Services t={t} theme={theme} />
+      <Why t={t} />
+      <ContainerShowcase c={t.containers} theme={theme} />
+      <FleetControlRoom t={t} />
+      <TwoWay t={t} />
+      <Industries t={t} />
+      <Coverage t={t} theme={theme} />
+      <Process t={t} />
+      <Problem t={t} />
       <Stats t={t} />
       <Moving t={t} />
-      <Problem t={t} />
-      <About t={t} />
-      <TwoWay t={t} />
-      <Services t={t} theme={theme} />
-      <ContainerShowcase c={t.containers} theme={theme} />
-      <Why t={t} />
-      <Team t={t} />
-      <Industries t={t} />
-      <Process t={t} />
-      <Coverage t={t} theme={theme} />
       <Insights t={t} />
       <CTA t={t} />
     </>
