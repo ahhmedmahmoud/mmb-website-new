@@ -187,7 +187,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sec-head.row { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
 
 /* ============ Type ============ */
-.eyebrow { display: inline-flex; align-items: center; gap: 12px; font-family: var(--ff-mono); font-size: 12px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--text-2); margin-bottom: 20px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 12px; font-family: var(--ff-mono); font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--text); margin-bottom: 20px; }
+.eyebrow .chev { width: 32px; height: 11px; }
 html[lang='en'] .eyebrow { text-transform: uppercase; letter-spacing: .1em; font-size: 12px; }
 .chev { width: 42px; height: 14px; color: var(--text); flex: none; }
 .eyebrow .chev { width: 30px; height: 10px; color: currentColor; }
@@ -418,6 +419,8 @@ html[dir='ltr'] .journey-tag { left: clamp(20px, 3vw, 40px); }
 .lane-truck { position: absolute; bottom: 22px; width: 220px; animation: drive 18s linear infinite; }
 .lane.is-rev .lane-truck { animation-direction: reverse; }
 .lane.is-rev .lane-truck svg { transform: scaleX(-1); }
+/* Counter-flip MMB text so it stays readable even when the truck faces the other way */
+.lane.is-rev .lane-truck svg text { transform: scaleX(-1); transform-origin: 24px 34px; transform-box: fill-box; }
 .lane-truck .lw { transform-box: fill-box; transform-origin: center; animation: spin .6s linear infinite; }
 @keyframes drive { from { left: -240px; } to { left: 100%; } }
 
