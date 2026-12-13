@@ -44,6 +44,24 @@ export const content = {
       title: 'نحرّك مصر إلى الأمام.. حاوية تلو الأخرى.',
       tag: 'للنقل اليوم شأن كبير.',
     },
+    homeChallenge: {
+      marketTag: 'التحدّي في السوق',
+      marketTitle: 'مسؤوليات ضائعة.. ومعايير متفاوتة.',
+      marketBody: 'في سوق نقل الحاويات في مصر، المسؤولية تتوزّع بين مقاول وسائق وطرف ثالث.\nوحين يقع خلل، لا يُجيبك أحد باسم الجميع.',
+      mmbTag: 'دور MMB',
+      mmbTitle: 'جهة واحدة.. مسؤولة عن الكل.',
+      mmbBody: 'في MMB Logistics، وحّدنا السلسلة في جهة واحدة.\nأسطول نملكه. سائقون نوظّفهم. غرفة تحكّم نُشغّلها. عقد نوقّعه معك.',
+    },
+    homeUsps: {
+      eyebrow: 'ما نقدّمه',
+      title: 'أربع ركائز.. في كل رحلة.',
+      items: [
+        ['أسطول مملوك', 'كل شاحنة ملك لـ MMB. لا مقاولين.', 'fleet'],
+        ['تتبّع لحظي', 'GPS على كل شاحنة، مربوط ببوابة العميل.', 'gps'],
+        ['تأمين شامل', 'الشاحنة والشحنة والسائق — على كل رحلة.', 'shield'],
+        ['عقد SLA', 'التزامات مكتوبة. فواتير بلا مفاجآت.', 'sla'],
+      ],
+    },
     problem: {
       eyebrow: 'لماذا يمثل النقل تحديًا في مصر؟',
       title: 'الشاحنة لم تصل.. ولا أحد يعرف أين الشحنة.',
@@ -215,6 +233,24 @@ export const content = {
     moving: {
       title: 'Moving Egypt forward — one container at a time.',
       tag: 'Transport, done at scale.',
+    },
+    homeChallenge: {
+      marketTag: 'The market challenge',
+      marketTitle: 'Lost accountability.\nDrifting standards.',
+      marketBody: "In Egypt's container trucking market, responsibility is split between a contractor, a driver, and a third party.\nWhen something breaks, nobody answers for all of it.",
+      mmbTag: 'The MMB answer',
+      mmbTitle: 'One party.\nAccountable for all of it.',
+      mmbBody: "At MMB Logistics, we've unified the chain into one party.\nA fleet we own. Drivers we employ. A control room we run. A contract we sign with you.",
+    },
+    homeUsps: {
+      eyebrow: 'What we deliver',
+      title: 'Four pillars. On every trip.',
+      items: [
+        ['Owned fleet', 'Every truck belongs to MMB. No contractors.', 'fleet'],
+        ['Live tracking', 'GPS on every truck, wired into the client portal.', 'gps'],
+        ['Full insurance', 'Truck, cargo and driver — covered on every trip.', 'shield'],
+        ['SLA contract', 'Written commitments. No surprise invoices.', 'sla'],
+      ],
     },
     problem: {
       eyebrow: 'Why trucking in Egypt hurts',

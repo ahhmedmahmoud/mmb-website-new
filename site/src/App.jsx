@@ -596,10 +596,55 @@ function Footer({ t, theme }) {
   )
 }
 
+function HomeChallenge({ t }) {
+  const h = t.homeChallenge
+  if (!h) return null
+  return (
+    <section className="challenge">
+      <div className="container challenge-grid">
+        <Reveal className="ch-col ch-market">
+          <p className="ch-tag">{h.marketTag}</p>
+          <h3 className="ch-title">{h.marketTitle}</h3>
+          <p className="ch-body">{h.marketBody}</p>
+        </Reveal>
+        <Reveal i={1} className="ch-col ch-mmb">
+          <p className="ch-tag ch-tag-mmb">{h.mmbTag}</p>
+          <h3 className="ch-title ch-title-mmb">{h.mmbTitle}</h3>
+          <p className="ch-body">{h.mmbBody}</p>
+        </Reveal>
+      </div>
+    </section>
+  )
+}
+
+function HomeUsps({ t }) {
+  const u = t.homeUsps
+  if (!u) return null
+  return (
+    <section className="usps">
+      <div className="container">
+        <Reveal><p className="eyebrow"><Chevrons />{u.eyebrow}</p></Reveal>
+        <Reveal i={1}><h2 className="h2 usps-title">{u.title}</h2></Reveal>
+        <div className="usp-strip">
+          {u.items.map(([label, desc, ico], i) => (
+            <Reveal key={i} i={i + 2} className="usp-cell">
+              <span className="usp-icon" aria-hidden="true"><Icon name={ico} /></span>
+              <h3 className="usp-label">{label}</h3>
+              <p className="usp-desc">{desc}</p>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function Home({ t, lang, theme }) {
   return (
     <>
       <Hero t={t} lang={lang} theme={theme} />
+      <HomeChallenge t={t} />
+      <HomeUsps t={t} />
       <About t={t} />
       <Services t={t} theme={theme} />
       <Why t={t} />

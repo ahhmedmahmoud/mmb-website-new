@@ -420,10 +420,50 @@ function CTA({ b }) {
   )
 }
 
+function Usps({ b }) {
+  return (
+    <section className="usps">
+      <div className="container">
+        {b.eyebrow && <Reveal><p className="eyebrow"><Chevrons />{b.eyebrow}</p></Reveal>}
+        {b.title && <Reveal i={1}><h2 className="h2 usps-title">{b.title}</h2></Reveal>}
+        <div className="usp-strip">
+          {b.items.map(([label, desc, ico], i) => (
+            <Reveal key={i} i={i + 2} className="usp-cell">
+              <span className="usp-icon" aria-hidden="true"><Icon name={ico || iconFor(label, 'fleet')} /></span>
+              <h3 className="usp-label">{label}</h3>
+              <p className="usp-desc">{desc}</p>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+function Challenge({ b }) {
+  return (
+    <section className="challenge">
+      <div className="container challenge-grid">
+        <Reveal className="ch-col ch-market">
+          <p className="ch-tag">{b.marketTag || 'في السوق'}</p>
+          <h3 className="ch-title">{b.marketTitle}</h3>
+          <p className="ch-body">{b.marketBody}</p>
+        </Reveal>
+        <Reveal i={1} className="ch-col ch-mmb">
+          <p className="ch-tag ch-tag-mmb">{b.mmbTag || 'في MMB'}</p>
+          <h3 className="ch-title ch-title-mmb">{b.mmbTitle}</h3>
+          <p className="ch-body">{b.mmbBody}</p>
+        </Reveal>
+      </div>
+    </section>
+  )
+}
+
 const map = {
   hero: PageHero, cards: Cards, links: Links, checks: Checks, problem: Problem, pains: Pains, split: Split,
   faq: Faq, related: Related, table: Table, quote: Quote, timeline: Timeline, statement: Statement,
   stats: Stats, tracker: Tracker, containers: ContainersBlock, posts: Posts, newsletter: Newsletter, article: Article, cta: CTA, contact: ContactPage,
+  usps: Usps, challenge: Challenge,
 }
 
 export default function Blocks({ page, data }) {
