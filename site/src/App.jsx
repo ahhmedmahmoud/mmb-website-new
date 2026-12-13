@@ -643,9 +643,9 @@ function Home({ t, lang, theme }) {
   return (
     <>
       <Hero t={t} lang={lang} theme={theme} />
+      <About t={t} />
       <HomeChallenge t={t} />
       <HomeUsps t={t} />
-      <About t={t} />
       <Services t={t} theme={theme} />
       <Why t={t} />
       <ContainerShowcase c={t.containers} theme={theme} />
