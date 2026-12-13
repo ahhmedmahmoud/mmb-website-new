@@ -179,27 +179,32 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .container { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--pad); }
-.section { padding-block: clamp(88px, 11vw, 150px); position: relative; }
+.section { padding-block: clamp(96px, 14vw, 200px); position: relative; }
 .section.tight { padding-block: clamp(56px, 7vw, 96px); }
-.sec-head { margin-bottom: clamp(40px, 5vw, 64px); }
+.sec-head { margin-bottom: clamp(56px, 7vw, 96px); }
 .sec-head.row { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
 
 /* ============ Type ============ */
-.eyebrow {
-  display: inline-flex; align-items: center; gap: 10px; margin-bottom: 20px;
-  font-size: 14px; font-weight: 800; color: var(--chip-ink); background: var(--chip-bg);
-  padding: 6px 14px 6px 12px; border-radius: 999px;
-}
+.eyebrow { display: inline-flex; align-items: center; gap: 12px; font-family: var(--ff-mono); font-size: 12px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--text-2); margin-bottom: 20px; }
 html[lang='en'] .eyebrow { text-transform: uppercase; letter-spacing: .1em; font-size: 12px; }
 .chev { width: 42px; height: 14px; color: var(--text); flex: none; }
 .eyebrow .chev { width: 30px; height: 10px; color: currentColor; }
 :root[data-theme='light'] .eyebrow .chev path:first-child { fill: #0b0b0c; }
 html[dir='rtl'] .chev { transform: scaleX(-1); }
-.h2 { font-size: clamp(32px, 4.8vw, 64px); line-height: 1.12; font-weight: 800; letter-spacing: -.02em; max-width: 16ch; text-wrap: balance; }
+.h2 {
+  font-family: var(--ff-display);
+  font-size: clamp(40px, 7vw, 104px);
+  line-height: .98;
+  font-weight: 800;
+  letter-spacing: -.028em;
+  max-width: 16ch;
+  text-wrap: balance;
+}
+html[lang='ar'] .h2 { font-weight: 900; line-height: 1.08; letter-spacing: -.015em; }
 html[lang='ar'] .h2 { line-height: 1.35; letter-spacing: 0; font-weight: 900; }
 .h2.wide { max-width: 22ch; }
 .h3-title { font-size: clamp(24px, 2.6vw, 34px); font-weight: 800; line-height: 1.3; max-width: 30ch; }
-.lead { font-size: clamp(17px, 1.4vw, 20px); color: var(--text-2); max-width: 60ch; margin-top: 22px; }
+.lead { font-size: clamp(18px, 1.5vw, 22px); color: var(--text-2); max-width: 62ch; margin-top: 28px; line-height: 1.55; font-weight: 400; }
 .link { display: inline-flex; align-items: center; gap: 8px; margin-top: 24px; font-weight: 800; background: var(--hl); padding-inline: 2px; }
 :root[data-theme='dark'] .link { color: var(--y); }
 .arrow { width: 20px; height: 20px; transition: transform .4s var(--ease); flex: none; }
@@ -381,7 +386,12 @@ html[dir='rtl'] .st-bar span { transform-origin: right; }
 }
 
 /* journey tag that follows the truck */
-.journey-tag { position: absolute; left: 0; top: 0; z-index: 3; pointer-events: none; will-change: transform; }
+.journey-tag { position: absolute; inset-inline-start: clamp(20px, 3vw, 40px); bottom: clamp(140px, 18vh, 200px); top: auto; left: auto; right: auto; z-index: 3; pointer-events: none; will-change: transform; }
+html[dir='rtl'] .journey-tag { right: clamp(20px, 3vw, 40px); }
+html[dir='ltr'] .journey-tag { left: clamp(20px, 3vw, 40px); }
+.journey-tag .jt-card { background: color-mix(in srgb, var(--paper) 85%, transparent); border: 1px solid var(--rule); backdrop-filter: blur(12px); padding: 12px 16px; border-radius: 99px; display: inline-flex; align-items: center; gap: 10px; font-size: 13px; }
+.journey-tag .jt-card b { font-weight: 700; color: var(--text); }
+.journey-tag .jt-card small { color: var(--text-2); font-size: 12px; display: block; }
 .jt-card { position: absolute; bottom: 0; left: 0; transform: translateX(-50%); display: flex; align-items: center; gap: 10px; white-space: nowrap; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 8px 16px 8px 10px; box-shadow: var(--shadow-lg); }
 .jt-card::after { content: ''; position: absolute; left: 50%; bottom: -7px; width: 12px; height: 12px; background: var(--surface); border: solid var(--line); border-width: 0 1px 1px 0; transform: translateX(-50%) rotate(45deg); }
 .jt-card .ico { width: 34px; height: 34px; padding: 4px; border-radius: 10px; background: var(--y); color: #0b0b0c; --bg: var(--y); }
@@ -390,7 +400,7 @@ html[dir='rtl'] .st-bar span { transform-origin: right; }
 .jt-card small { font-size: 12px; color: var(--text-2); }
 @media (max-width: 700px) {
   .jt-card small { display: none; }
-  .journey-tag { transform: none !important; left: 16px; top: auto; bottom: 104px; }
+  .journey-tag { transform: none !important; bottom: 110px; }
   .journey-tag .jt-card { width: max-content; max-width: calc(100vw - 110px); }
   .jt-card::after { display: none; }
   .hero-copy { padding-top: 104px; isolation: isolate; }
