@@ -118,6 +118,16 @@ function Hero({ t, lang, theme }) {
           <Icon name="container" size={22} />{t.hero.hint}
         </motion.p>
 
+        <div className="gps-rail" aria-hidden="true">
+          {t.scenes.map((s, i) => (
+            <button key={s.k} className={'gps-rail-dot' + (scn === i ? ' is-on' : scn > i ? ' is-done' : '')} data-label={s.k} onClick={() => goScene(i)} aria-label={s.k} />
+          ))}
+        </div>
+
+        <motion.div className="hero-scroll-indicator" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.5, duration: 0.8 }}>
+          <span>{lang === 'ar' ? 'انزل' : 'Scroll'}</span>
+        </motion.div>
+
         <AnimatePresence>
           {route && (
             <motion.aside
