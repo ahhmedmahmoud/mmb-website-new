@@ -340,8 +340,9 @@ function Pains({ b, ui }) {
 }
 
 function Split({ b }) {
+  const big = b.big ? ' split-big' : ''
   return (
-    <section className="section">
+    <section className={`section${big}`}>
       <div className="container about-grid">
         <div>
           <Reveal><Eyebrow>{b.eyebrow}</Eyebrow></Reveal>

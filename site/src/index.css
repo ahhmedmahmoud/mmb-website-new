@@ -1151,3 +1151,9 @@ html[lang='ar'] .fr-h { font-weight: 900; line-height: 1.25; }
 /* Accent text: use text color in light mode for readability */
 :root[data-theme='dark'] .hv-accent-text { fill: var(--y); }
 
+
+/* Split block "big" variant — for Our Model and similar prominent splits */
+.split-big .h2 { font-size: clamp(40px, 6.2vw, 88px); line-height: 1.02; letter-spacing: -.028em; }
+.split-big .lead { font-size: clamp(16px, 1.3vw, 20px); line-height: 1.7; }
+.split-big { padding-block: clamp(90px, 11vw, 160px); }
+
