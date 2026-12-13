@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { Reveal, Chevrons, Eyebrow, Arrow, ease } from '../ui'
 import ContactPage from './Contact'
 import { Icon, ICONS } from '../icons'
-import { TruckStageView, Count, ContainerShowcase } from '../components'
+import { Count, ContainerShowcase } from '../components'
 import { content } from '../i18n'
 import { useLang } from '../i18n'
 import { submitLead } from '../lib/lead'
@@ -23,6 +23,114 @@ const iconFor = (txt, fallback = 'container') => (KEYS.find(([re]) => re.test(tx
 
 
 const n2 = (i) => String(i + 1).padStart(2, '0')
+
+function HeroVisual({ variant = 0 }) {
+  if (variant === 1) return <RouteVisual />
+  if (variant === 2) return <PortalVisual />
+  return <TruckVisual />
+}
+
+function TruckVisual() {
+  return (
+    <motion.div className="hero-visual tv-truck" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
+      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Container truck">
+        <defs>
+          <linearGradient id="gRoad" x1="0" x2="0" y1="0" y2="1">
+            <stop offset="0" stopColor="#111" /><stop offset="1" stopColor="#1b1b1e" />
+          </linearGradient>
+        </defs>
+        <rect x="0" y="260" width="520" height="80" fill="url(#gRoad)" />
+        <path d="M0 300 h520" stroke="#2a2a2e" strokeWidth="2" strokeDasharray="14 10" />
+        {[60, 160, 260, 360, 460].map((x, i) => (
+          <circle key={i} cx={x} cy={325} r="2.5" fill="#f5f80b" opacity={0.6} />
+        ))}
+        <g transform="translate(90,120)">
+          <rect x="0" y="40" width="240" height="120" fill="#232326" stroke="#f5f80b" strokeWidth="2" rx="6" />
+          <rect x="0" y="40" width="240" height="40" fill="#f5f80b" opacity="0.95" />
+          <text x="120" y="120" textAnchor="middle" fill="#fff" fontFamily="monospace" fontSize="22" fontWeight="800" letterSpacing="2">MMB</text>
+          <text x="120" y="150" textAnchor="middle" fill="#9a9a9e" fontFamily="monospace" fontSize="10" letterSpacing="2">40ft · FCL</text>
+          <rect x="245" y="60" width="90" height="100" fill="#2d2d31" stroke="#444" rx="6" />
+          <rect x="255" y="72" width="70" height="30" fill="#0e0e10" rx="2" />
+          <rect x="255" y="110" width="30" height="8" fill="#f5f80b" />
+          <circle cx="40" cy="170" r="22" fill="#111" stroke="#333" strokeWidth="2" /><circle cx="40" cy="170" r="10" fill="#1d1d1f" />
+          <circle cx="290" cy="170" r="22" fill="#111" stroke="#333" strokeWidth="2" /><circle cx="290" cy="170" r="10" fill="#1d1d1f" />
+        </g>
+        <g transform="translate(360,80)">
+          <circle cx="0" cy="0" r="28" fill="none" stroke="#f5f80b" strokeWidth="2" opacity="0.4" />
+          <circle cx="0" cy="0" r="18" fill="none" stroke="#f5f80b" strokeWidth="2" opacity="0.7" />
+          <circle cx="0" cy="0" r="6" fill="#f5f80b" />
+          <text x="0" y="-42" textAnchor="middle" fill="#f5f80b" fontFamily="monospace" fontSize="10" fontWeight="700" letterSpacing="2">LIVE GPS</text>
+        </g>
+      </svg>
+    </motion.div>
+  )
+}
+
+function RouteVisual() {
+  return (
+    <motion.div className="hero-visual tv-route" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
+      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Route">
+        <rect x="20" y="20" width="480" height="340" fill="#111114" stroke="#2a2a2e" rx="14" />
+        <g opacity="0.3">
+          {[0,1,2,3,4,5,6,7].map(i => <line key={i} x1={20+i*60} y1="20" x2={20+i*60} y2="360" stroke="#2a2a2e" />)}
+          {[0,1,2,3,4,5].map(i => <line key={i} x1="20" y1={20+i*60} x2="500" y2={20+i*60} stroke="#2a2a2e" />)}
+        </g>
+        <path d="M60 280 C 140 280, 180 160, 260 140 S 400 220, 460 100" fill="none" stroke="#3a3a3e" strokeWidth="6" />
+        <path d="M60 280 C 140 280, 180 160, 260 140 S 400 220, 460 100" fill="none" stroke="#f5f80b" strokeWidth="3" strokeDasharray="6 6" />
+        <g>
+          <circle cx="60" cy="280" r="10" fill="#f5f80b" /><circle cx="60" cy="280" r="4" fill="#0a0a0a" />
+          <text x="60" y="310" textAnchor="middle" fill="#9a9a9e" fontFamily="monospace" fontSize="10" fontWeight="700" letterSpacing="2">ALEX</text>
+        </g>
+        <g>
+          <circle cx="460" cy="100" r="10" fill="#fff" /><circle cx="460" cy="100" r="4" fill="#0a0a0a" />
+          <text x="460" y="88" textAnchor="middle" fill="#9a9a9e" fontFamily="monospace" fontSize="10" fontWeight="700" letterSpacing="2">6 OCT</text>
+        </g>
+        <g transform="translate(260,140)">
+          <rect x="-28" y="-14" width="56" height="28" fill="#f5f80b" rx="4" />
+          <text x="0" y="5" textAnchor="middle" fill="#0a0a0a" fontFamily="monospace" fontSize="11" fontWeight="800">MMB</text>
+        </g>
+        <g transform="translate(40,40)">
+          <rect x="0" y="0" width="150" height="48" fill="#1a1a1d" stroke="#2a2a2e" rx="6" />
+          <text x="10" y="18" fill="#9a9a9e" fontFamily="monospace" fontSize="9" letterSpacing="2">TRIP · MMB-2041</text>
+          <text x="10" y="36" fill="#f5f80b" fontFamily="monospace" fontSize="11" fontWeight="800">IN TRANSIT · ETA 14:20</text>
+        </g>
+      </svg>
+    </motion.div>
+  )
+}
+
+function PortalVisual() {
+  return (
+    <motion.div className="hero-visual tv-portal" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
+      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Client portal">
+        <rect x="20" y="20" width="480" height="340" fill="#111114" stroke="#2a2a2e" rx="14" />
+        <rect x="20" y="20" width="480" height="40" fill="#1a1a1d" />
+        <circle cx="40" cy="40" r="5" fill="#f5f80b" /><circle cx="58" cy="40" r="5" fill="#333" /><circle cx="76" cy="40" r="5" fill="#333" />
+        <text x="260" y="45" textAnchor="middle" fill="#9a9a9e" fontFamily="monospace" fontSize="10" letterSpacing="2">MMB · CLIENT PORTAL</text>
+        {[[40,80,'ACTIVE','12'],[180,80,'ON-TIME','98%'],[320,80,'INSURED','100%']].map(([x,y,l,v],i)=>(
+          <g key={i} transform={`translate(${x},${y})`}>
+            <rect x="0" y="0" width="128" height="68" fill="#1a1a1d" stroke="#2a2a2e" rx="8" />
+            <text x="14" y="26" fill="#9a9a9e" fontFamily="monospace" fontSize="9" letterSpacing="2">{l}</text>
+            <text x="14" y="52" fill="#f5f80b" fontFamily="monospace" fontSize="22" fontWeight="800">{v}</text>
+          </g>
+        ))}
+        <g transform="translate(40,170)">
+          <rect x="0" y="0" width="440" height="160" fill="#1a1a1d" stroke="#2a2a2e" rx="8" />
+          {[[20,30,'MMB-2041','40ft · ALEX → 6 OCT','IN TRANSIT'],
+            [20,70,'MMB-2039','20ft · SOKHNA → OBOUR','DELIVERED'],
+            [20,110,'MMB-2037','40ft · ALEX → NASR CITY','LOADING']].map(([x,y,id,rt,st],i)=>(
+            <g key={i} transform={`translate(${x},${y})`}>
+              <text x="0" y="12" fill="#fff" fontFamily="monospace" fontSize="11" fontWeight="700">{id}</text>
+              <text x="90" y="12" fill="#9a9a9e" fontFamily="monospace" fontSize="10">{rt}</text>
+              <rect x="320" y="0" width="80" height="18" fill="#2a2a2e" rx="3" />
+              <text x="360" y="13" textAnchor="middle" fill={st==='DELIVERED'?'#6ac77e':'#f5f80b'} fontFamily="monospace" fontSize="9" fontWeight="700">{st}</text>
+            </g>
+          ))}
+        </g>
+      </svg>
+    </motion.div>
+  )
+}
 
 let heroCount = 0
 function PageHero({ b }) {
@@ -44,7 +152,7 @@ function PageHero({ b }) {
             </motion.div>
           )}
         </div>
-        <TruckStageView theme={theme} variant={variant} hint={lang === 'ar' ? 'اسحب لتدوير الشاحنة' : 'Drag to spin'} />
+        <HeroVisual variant={variant} />
       </div>
     </section>
   )
