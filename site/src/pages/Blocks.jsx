@@ -24,42 +24,63 @@ const iconFor = (txt, fallback = 'container') => (KEYS.find(([re]) => re.test(tx
 
 const n2 = (i) => String(i + 1).padStart(2, '0')
 
-function HeroVisual({ variant = 0 }) {
-  if (variant === 1) return <RouteVisual />
-  if (variant === 2) return <PortalVisual />
+const PAGE_VISUAL = {
+  '/about': 'portal',
+  '/services': 'truck',
+  '/fleet': 'fleet',
+  '/industries': 'route',
+  '/insights': 'portal',
+  '/services/container-transportation': 'truck',
+  '/services/dedicated-fleet': 'fleet',
+  '/services/gps-tracking': 'portal',
+  '/services/insured-transportation': 'shield',
+  '/services/sla-transport': 'contract',
+  '/services/cross-border': 'route',
+  '/services/logistics-consulting': 'portal',
+  '/industries/freight-forwarders': 'portal',
+  '/industries/3pl': 'portal',
+  '/industries/importers': 'truck',
+  '/industries/exporters': 'route',
+  '/industries/manufacturers': 'fleet',
+  '/industries/fmcg': 'fleet',
+}
+
+function HeroVisual({ pathname }) {
+  const kind = PAGE_VISUAL[pathname] || 'truck'
+  if (kind === 'portal') return <PortalVisual />
+  if (kind === 'route') return <RouteVisual />
+  if (kind === 'fleet') return <FleetGridVisual />
+  if (kind === 'shield') return <ShieldVisual />
+  if (kind === 'contract') return <ContractVisual />
   return <TruckVisual />
 }
 
 function TruckVisual() {
   return (
-    <motion.div className="hero-visual tv-truck" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
-      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Container truck">
-        <defs>
-          <linearGradient id="gRoad" x1="0" x2="0" y1="0" y2="1">
-            <stop offset="0" stopColor="#111" /><stop offset="1" stopColor="#1b1b1e" />
-          </linearGradient>
-        </defs>
-        <rect x="0" y="260" width="520" height="80" fill="url(#gRoad)" />
-        <path d="M0 300 h520" stroke="#2a2a2e" strokeWidth="2" strokeDasharray="14 10" />
+    <motion.div className="hero-visual" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
+      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Container truck" className="hv-svg">
+        <rect x="0" y="260" width="520" height="80" className="hv-road" />
+        <path d="M0 300 h520" className="hv-road-line" strokeDasharray="14 10" />
         {[60, 160, 260, 360, 460].map((x, i) => (
-          <circle key={i} cx={x} cy={325} r="2.5" fill="#f5f80b" opacity={0.6} />
+          <circle key={i} cx={x} cy={325} r="2.5" className="hv-accent-fill" opacity={0.6} />
         ))}
         <g transform="translate(90,120)">
-          <rect x="0" y="40" width="240" height="120" fill="#232326" stroke="#f5f80b" strokeWidth="2" rx="6" />
-          <rect x="0" y="40" width="240" height="40" fill="#f5f80b" opacity="0.95" />
-          <text x="120" y="120" textAnchor="middle" fill="#fff" fontFamily="monospace" fontSize="22" fontWeight="800" letterSpacing="2">MMB</text>
-          <text x="120" y="150" textAnchor="middle" fill="#9a9a9e" fontFamily="monospace" fontSize="10" letterSpacing="2">40ft · FCL</text>
-          <rect x="245" y="60" width="90" height="100" fill="#2d2d31" stroke="#444" rx="6" />
-          <rect x="255" y="72" width="70" height="30" fill="#0e0e10" rx="2" />
-          <rect x="255" y="110" width="30" height="8" fill="#f5f80b" />
-          <circle cx="40" cy="170" r="22" fill="#111" stroke="#333" strokeWidth="2" /><circle cx="40" cy="170" r="10" fill="#1d1d1f" />
-          <circle cx="290" cy="170" r="22" fill="#111" stroke="#333" strokeWidth="2" /><circle cx="290" cy="170" r="10" fill="#1d1d1f" />
+          <rect x="0" y="40" width="240" height="120" className="hv-panel" rx="6" />
+          <rect x="0" y="40" width="240" height="40" className="hv-accent-fill" />
+          <text x="120" y="68" textAnchor="middle" fontFamily="monospace" fontSize="14" fontWeight="800" letterSpacing="2" fill="#0a0a0a">CONTAINER</text>
+          <text x="120" y="128" textAnchor="middle" className="hv-text" fontFamily="monospace" fontSize="22" fontWeight="800" letterSpacing="2">MMB</text>
+          <text x="120" y="150" textAnchor="middle" className="hv-text-muted" fontFamily="monospace" fontSize="10" letterSpacing="2">40ft · FCL</text>
+          <rect x="245" y="60" width="90" height="100" className="hv-panel-alt" rx="6" />
+          <rect x="255" y="72" width="70" height="30" className="hv-window" rx="2" />
+          <rect x="255" y="110" width="30" height="8" className="hv-accent-fill" />
+          <circle cx="40" cy="170" r="22" className="hv-wheel" /><circle cx="40" cy="170" r="10" className="hv-wheel-inner" />
+          <circle cx="290" cy="170" r="22" className="hv-wheel" /><circle cx="290" cy="170" r="10" className="hv-wheel-inner" />
         </g>
-        <g transform="translate(360,80)">
-          <circle cx="0" cy="0" r="28" fill="none" stroke="#f5f80b" strokeWidth="2" opacity="0.4" />
-          <circle cx="0" cy="0" r="18" fill="none" stroke="#f5f80b" strokeWidth="2" opacity="0.7" />
-          <circle cx="0" cy="0" r="6" fill="#f5f80b" />
-          <text x="0" y="-42" textAnchor="middle" fill="#f5f80b" fontFamily="monospace" fontSize="10" fontWeight="700" letterSpacing="2">LIVE GPS</text>
+        <g transform="translate(400,100)">
+          <circle cx="0" cy="0" r="28" fill="none" className="hv-accent-stroke" strokeWidth="2" opacity="0.4" />
+          <circle cx="0" cy="0" r="18" fill="none" className="hv-accent-stroke" strokeWidth="2" opacity="0.7" />
+          <circle cx="0" cy="0" r="6" className="hv-accent-fill" />
+          <text x="0" y="-42" textAnchor="middle" className="hv-accent-text" fontFamily="monospace" fontSize="10" fontWeight="700" letterSpacing="2">LIVE GPS</text>
         </g>
       </svg>
     </motion.div>
@@ -68,31 +89,31 @@ function TruckVisual() {
 
 function RouteVisual() {
   return (
-    <motion.div className="hero-visual tv-route" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
-      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Route">
-        <rect x="20" y="20" width="480" height="340" fill="#111114" stroke="#2a2a2e" rx="14" />
+    <motion.div className="hero-visual" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
+      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Route" className="hv-svg">
+        <rect x="20" y="20" width="480" height="340" className="hv-frame" rx="14" />
         <g opacity="0.3">
-          {[0,1,2,3,4,5,6,7].map(i => <line key={i} x1={20+i*60} y1="20" x2={20+i*60} y2="360" stroke="#2a2a2e" />)}
-          {[0,1,2,3,4,5].map(i => <line key={i} x1="20" y1={20+i*60} x2="500" y2={20+i*60} stroke="#2a2a2e" />)}
+          {[0,1,2,3,4,5,6,7].map(i => <line key={i} x1={20+i*60} y1="20" x2={20+i*60} y2="360" className="hv-grid" />)}
+          {[0,1,2,3,4,5].map(i => <line key={i} x1="20" y1={20+i*60} x2="500" y2={20+i*60} className="hv-grid" />)}
         </g>
-        <path d="M60 280 C 140 280, 180 160, 260 140 S 400 220, 460 100" fill="none" stroke="#3a3a3e" strokeWidth="6" />
-        <path d="M60 280 C 140 280, 180 160, 260 140 S 400 220, 460 100" fill="none" stroke="#f5f80b" strokeWidth="3" strokeDasharray="6 6" />
+        <path d="M60 280 C 140 280, 180 160, 260 140 S 400 220, 460 100" fill="none" className="hv-route-base" strokeWidth="6" />
+        <path d="M60 280 C 140 280, 180 160, 260 140 S 400 220, 460 100" fill="none" className="hv-accent-stroke" strokeWidth="3" strokeDasharray="6 6" />
         <g>
-          <circle cx="60" cy="280" r="10" fill="#f5f80b" /><circle cx="60" cy="280" r="4" fill="#0a0a0a" />
-          <text x="60" y="310" textAnchor="middle" fill="#9a9a9e" fontFamily="monospace" fontSize="10" fontWeight="700" letterSpacing="2">ALEX</text>
+          <circle cx="60" cy="280" r="10" className="hv-accent-fill" /><circle cx="60" cy="280" r="4" fill="#0a0a0a" />
+          <text x="60" y="310" textAnchor="middle" className="hv-text-muted" fontFamily="monospace" fontSize="10" fontWeight="700" letterSpacing="2">ALEX</text>
         </g>
         <g>
-          <circle cx="460" cy="100" r="10" fill="#fff" /><circle cx="460" cy="100" r="4" fill="#0a0a0a" />
-          <text x="460" y="88" textAnchor="middle" fill="#9a9a9e" fontFamily="monospace" fontSize="10" fontWeight="700" letterSpacing="2">6 OCT</text>
+          <circle cx="460" cy="100" r="10" className="hv-text-fill" /><circle cx="460" cy="100" r="4" className="hv-bg-fill" />
+          <text x="460" y="88" textAnchor="middle" className="hv-text-muted" fontFamily="monospace" fontSize="10" fontWeight="700" letterSpacing="2">6 OCT</text>
         </g>
         <g transform="translate(260,140)">
-          <rect x="-28" y="-14" width="56" height="28" fill="#f5f80b" rx="4" />
+          <rect x="-28" y="-14" width="56" height="28" className="hv-accent-fill" rx="4" />
           <text x="0" y="5" textAnchor="middle" fill="#0a0a0a" fontFamily="monospace" fontSize="11" fontWeight="800">MMB</text>
         </g>
         <g transform="translate(40,40)">
-          <rect x="0" y="0" width="150" height="48" fill="#1a1a1d" stroke="#2a2a2e" rx="6" />
-          <text x="10" y="18" fill="#9a9a9e" fontFamily="monospace" fontSize="9" letterSpacing="2">TRIP · MMB-2041</text>
-          <text x="10" y="36" fill="#f5f80b" fontFamily="monospace" fontSize="11" fontWeight="800">IN TRANSIT · ETA 14:20</text>
+          <rect x="0" y="0" width="150" height="48" className="hv-panel" rx="6" />
+          <text x="10" y="18" className="hv-text-muted" fontFamily="monospace" fontSize="9" letterSpacing="2">TRIP · MMB-2041</text>
+          <text x="10" y="36" className="hv-accent-text" fontFamily="monospace" fontSize="11" fontWeight="800">IN TRANSIT · ETA 14:20</text>
         </g>
       </svg>
     </motion.div>
@@ -101,29 +122,29 @@ function RouteVisual() {
 
 function PortalVisual() {
   return (
-    <motion.div className="hero-visual tv-portal" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
-      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Client portal">
-        <rect x="20" y="20" width="480" height="340" fill="#111114" stroke="#2a2a2e" rx="14" />
-        <rect x="20" y="20" width="480" height="40" fill="#1a1a1d" />
-        <circle cx="40" cy="40" r="5" fill="#f5f80b" /><circle cx="58" cy="40" r="5" fill="#333" /><circle cx="76" cy="40" r="5" fill="#333" />
-        <text x="260" y="45" textAnchor="middle" fill="#9a9a9e" fontFamily="monospace" fontSize="10" letterSpacing="2">MMB · CLIENT PORTAL</text>
+    <motion.div className="hero-visual" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
+      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Client portal" className="hv-svg">
+        <rect x="20" y="20" width="480" height="340" className="hv-frame" rx="14" />
+        <rect x="20" y="20" width="480" height="40" className="hv-panel" />
+        <circle cx="40" cy="40" r="5" className="hv-accent-fill" /><circle cx="58" cy="40" r="5" className="hv-dot" /><circle cx="76" cy="40" r="5" className="hv-dot" />
+        <text x="260" y="45" textAnchor="middle" className="hv-text-muted" fontFamily="monospace" fontSize="10" letterSpacing="2">MMB · CLIENT PORTAL</text>
         {[[40,80,'ACTIVE','12'],[180,80,'ON-TIME','98%'],[320,80,'INSURED','100%']].map(([x,y,l,v],i)=>(
           <g key={i} transform={`translate(${x},${y})`}>
-            <rect x="0" y="0" width="128" height="68" fill="#1a1a1d" stroke="#2a2a2e" rx="8" />
-            <text x="14" y="26" fill="#9a9a9e" fontFamily="monospace" fontSize="9" letterSpacing="2">{l}</text>
-            <text x="14" y="52" fill="#f5f80b" fontFamily="monospace" fontSize="22" fontWeight="800">{v}</text>
+            <rect x="0" y="0" width="128" height="68" className="hv-panel" rx="8" />
+            <text x="14" y="26" className="hv-text-muted" fontFamily="monospace" fontSize="9" letterSpacing="2">{l}</text>
+            <text x="14" y="52" className="hv-accent-text" fontFamily="monospace" fontSize="22" fontWeight="800">{v}</text>
           </g>
         ))}
         <g transform="translate(40,170)">
-          <rect x="0" y="0" width="440" height="160" fill="#1a1a1d" stroke="#2a2a2e" rx="8" />
+          <rect x="0" y="0" width="440" height="160" className="hv-panel" rx="8" />
           {[[20,30,'MMB-2041','40ft · ALEX → 6 OCT','IN TRANSIT'],
             [20,70,'MMB-2039','20ft · SOKHNA → OBOUR','DELIVERED'],
             [20,110,'MMB-2037','40ft · ALEX → NASR CITY','LOADING']].map(([x,y,id,rt,st],i)=>(
             <g key={i} transform={`translate(${x},${y})`}>
-              <text x="0" y="12" fill="#fff" fontFamily="monospace" fontSize="11" fontWeight="700">{id}</text>
-              <text x="90" y="12" fill="#9a9a9e" fontFamily="monospace" fontSize="10">{rt}</text>
-              <rect x="320" y="0" width="80" height="18" fill="#2a2a2e" rx="3" />
-              <text x="360" y="13" textAnchor="middle" fill={st==='DELIVERED'?'#6ac77e':'#f5f80b'} fontFamily="monospace" fontSize="9" fontWeight="700">{st}</text>
+              <text x="0" y="12" className="hv-text" fontFamily="monospace" fontSize="11" fontWeight="700">{id}</text>
+              <text x="90" y="12" className="hv-text-muted" fontFamily="monospace" fontSize="10">{rt}</text>
+              <rect x="320" y="0" width="80" height="18" className="hv-chip" rx="3" />
+              <text x="360" y="13" textAnchor="middle" fontFamily="monospace" fontSize="9" fontWeight="700" fill={st==='DELIVERED'?'#4caf50':'#d4a800'}>{st}</text>
             </g>
           ))}
         </g>
@@ -132,10 +153,78 @@ function PortalVisual() {
   )
 }
 
-let heroCount = 0
+function FleetGridVisual() {
+  const trucks = Array.from({ length: 12 }, (_, i) => ({ x: 40 + (i % 4) * 120, y: 60 + Math.floor(i / 4) * 100, hl: i === 5 }))
+  return (
+    <motion.div className="hero-visual" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
+      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Owned fleet" className="hv-svg">
+        <rect x="20" y="20" width="480" height="340" className="hv-frame" rx="14" />
+        <text x="40" y="45" className="hv-text-muted" fontFamily="monospace" fontSize="10" letterSpacing="2">MMB FLEET · OWNED 100%</text>
+        {trucks.map((t, i) => (
+          <g key={i} transform={`translate(${t.x},${t.y})`}>
+            <rect x="0" y="0" width="90" height="70" className={t.hl ? 'hv-panel-highlight' : 'hv-panel'} rx="6" />
+            <rect x="8" y="8" width="60" height="22" className={t.hl ? 'hv-accent-fill' : 'hv-panel-alt'} rx="2" />
+            <text x="38" y="23" textAnchor="middle" fontFamily="monospace" fontSize="8" fontWeight="800" letterSpacing="1.5" fill={t.hl ? '#0a0a0a' : 'currentColor'} className={t.hl ? '' : 'hv-text'}>MMB</text>
+            <circle cx="20" cy="56" r="6" className="hv-wheel" /><circle cx="58" cy="56" r="6" className="hv-wheel" />
+            <text x="45" y="42" textAnchor="middle" className="hv-text-muted" fontFamily="monospace" fontSize="7">{(2040 + i).toString()}</text>
+          </g>
+        ))}
+        <g transform="translate(40,340)">
+          <text className="hv-accent-text" fontFamily="monospace" fontSize="11" fontWeight="800" letterSpacing="2">12 TRUCKS · ALL TRACKED · ALL INSURED</text>
+        </g>
+      </svg>
+    </motion.div>
+  )
+}
+
+function ShieldVisual() {
+  return (
+    <motion.div className="hero-visual" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
+      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="Insurance" className="hv-svg">
+        <rect x="20" y="20" width="480" height="340" className="hv-frame" rx="14" />
+        <g transform="translate(260,190)">
+          <path d="M-90 -110 L90 -110 L90 30 Q90 90 0 120 Q-90 90 -90 30 Z" className="hv-accent-fill" opacity="0.15" />
+          <path d="M-90 -110 L90 -110 L90 30 Q90 90 0 120 Q-90 90 -90 30 Z" className="hv-accent-stroke" strokeWidth="3" fill="none" />
+          <path d="M-30 -5 L-5 30 L45 -40" className="hv-accent-stroke" strokeWidth="6" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        </g>
+        {[['TRUCK','100%',110],['CARGO','100%',260],['DRIVER','100%',410]].map(([l,v,x],i)=>(
+          <g key={i} transform={`translate(${x},340)`}>
+            <text x="0" y="0" textAnchor="middle" className="hv-text-muted" fontFamily="monospace" fontSize="9" letterSpacing="2">{l}</text>
+            <text x="0" y="-18" textAnchor="middle" className="hv-accent-text" fontFamily="monospace" fontSize="14" fontWeight="800">{v}</text>
+          </g>
+        ))}
+        <text x="260" y="70" textAnchor="middle" className="hv-text-muted" fontFamily="monospace" fontSize="10" letterSpacing="2">COMPREHENSIVE COVER · EVERY TRIP</text>
+      </svg>
+    </motion.div>
+  )
+}
+
+function ContractVisual() {
+  return (
+    <motion.div className="hero-visual" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease, delay: 0.25 }}>
+      <svg viewBox="0 0 520 380" xmlns="http://www.w3.org/2000/svg" aria-label="SLA contract" className="hv-svg">
+        <rect x="20" y="20" width="480" height="340" className="hv-frame" rx="14" />
+        <g transform="translate(140,50)">
+          <rect x="0" y="0" width="240" height="280" className="hv-panel" rx="6" />
+          <text x="20" y="34" className="hv-accent-text" fontFamily="monospace" fontSize="12" fontWeight="800" letterSpacing="2">SLA · MMB-2025-091</text>
+          <line x1="20" y1="48" x2="220" y2="48" className="hv-grid" />
+          {['Pickup window: ±30 min','On-time rate: ≥ 97%','Response time: < 15 min','Full insurance: ALL trips','Fuel clause: formula-based'].map((t, i) => (
+            <g key={i} transform={`translate(20,${74 + i * 36})`}>
+              <circle cx="8" cy="-4" r="8" className="hv-accent-fill" />
+              <path d="M4 -4 L7 -1 L12 -8" className="hv-bg-stroke" strokeWidth="2" fill="none" strokeLinecap="round" />
+              <text x="26" y="0" className="hv-text" fontFamily="monospace" fontSize="10" fontWeight="600">{t}</text>
+            </g>
+          ))}
+          <text x="20" y="260" className="hv-text-muted" fontFamily="monospace" fontSize="9" letterSpacing="2">SIGNED · BINDING · MEASURABLE</text>
+        </g>
+      </svg>
+    </motion.div>
+  )
+}
+
 function PageHero({ b }) {
-  const { theme, lang } = useLang()
-  const [variant] = useState(() => heroCount++ % 3)
+  const { lang } = useLang()
+  const pathname = typeof window !== 'undefined' ? window.location.pathname : '/'
   return (
     <section className="p-hero has-visual">
       <div className="p-hero-chev" aria-hidden="true"><Chevrons /></div>
@@ -152,7 +241,7 @@ function PageHero({ b }) {
             </motion.div>
           )}
         </div>
-        <HeroVisual variant={variant} />
+        <HeroVisual pathname={pathname} />
       </div>
     </section>
   )

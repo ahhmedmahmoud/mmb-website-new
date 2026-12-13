@@ -1119,8 +1119,35 @@ html[lang='ar'] .fr-h { font-weight: 900; line-height: 1.25; }
 .ch-mmb .ch-body { color: #1a1a1a; }
 
 
-/* ===== Hero Visual (2D SVG replacement for 3D canvas) ===== */
+/* ===== Hero Visual (2D SVG, theme-aware) ===== */
 .hero-visual { width: 100%; max-width: 580px; aspect-ratio: 520/380; display: block; }
 .hero-visual svg { width: 100%; height: 100%; display: block; border-radius: 16px; }
 .p-hero .hero-visual { margin-inline-start: auto; }
+
+/* Theme-aware SVG colors — use the project's token names */
+.hv-svg { color: var(--text); }
+.hv-frame { fill: var(--surface); stroke: var(--line); stroke-width: 1; }
+.hv-panel { fill: var(--bg); stroke: var(--line); stroke-width: 1; }
+.hv-panel-alt { fill: var(--surface-2); stroke: var(--line); stroke-width: 1; }
+.hv-panel-highlight { fill: var(--bg); stroke: var(--y); stroke-width: 2; }
+.hv-text { fill: var(--text); }
+.hv-text-fill { fill: var(--text); }
+.hv-text-muted { fill: var(--text-2); }
+.hv-bg-fill { fill: var(--bg); }
+.hv-bg-stroke { stroke: var(--bg); }
+.hv-accent-fill { fill: var(--y); }
+.hv-accent-stroke { stroke: var(--y); }
+.hv-accent-text { fill: var(--text); }
+.hv-grid { stroke: var(--line); }
+.hv-road { fill: var(--surface-2); }
+.hv-road-line { stroke: var(--line); fill: none; stroke-width: 2; }
+.hv-route-base { stroke: var(--line); }
+.hv-window { fill: var(--bg); }
+.hv-wheel { fill: var(--surface); stroke: var(--line); stroke-width: 2; }
+.hv-wheel-inner { fill: var(--surface-2); }
+.hv-dot { fill: var(--line); }
+.hv-chip { fill: var(--surface-2); stroke: var(--line); stroke-width: 1; }
+
+/* Accent text: use text color in light mode for readability */
+:root[data-theme='dark'] .hv-accent-text { fill: var(--y); }
 
