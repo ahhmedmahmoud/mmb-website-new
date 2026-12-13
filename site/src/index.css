@@ -181,8 +181,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 
 .container { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--pad); }
-.section { padding-block: clamp(96px, 14vw, 200px); position: relative; }
-.section.tight { padding-block: clamp(56px, 7vw, 96px); }
+.section { padding-block: clamp(56px, 7vw, 100px); position: relative; }
+.section.tight { padding-block: clamp(40px, 5vw, 72px); }
 .sec-head { margin-bottom: clamp(56px, 7vw, 96px); }
 .sec-head.row { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
 
@@ -425,7 +425,7 @@ html[dir='ltr'] .journey-tag { left: clamp(20px, 3vw, 40px); }
 @keyframes drive { from { left: -240px; } to { left: 100%; } }
 
 /* ============ Stats ============ */
-.stats { position: relative; z-index: 2; padding-block: clamp(64px, 8vw, 110px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.stats { position: relative; z-index: 2; padding-block: clamp(44px, 5.5vw, 76px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
 .stat { display: grid; gap: 10px; padding: 36px clamp(20px, 2vw, 32px); background: transparent; border: 0; border-inline-end: 1px solid var(--line); box-shadow: none; position: relative; }
 .stat:last-child { border-inline-end: 0; }
@@ -579,7 +579,7 @@ html[lang='ar'] .cta-title { font-weight: 900; line-height: 1.04; letter-spacing
 .cta-actions a[dir] { border-bottom: 2px solid; }
 .cta .lane { margin-top: 64px; }
 .cta .lane-road { background: #0b0b0c; }
-.cta-sm { padding-block: clamp(72px, 9vw, 120px); }
+.cta-sm { padding-block: clamp(52px, 6.5vw, 88px); }
 .cta-sm .cta-title { font-size: clamp(30px, 4.4vw, 60px); max-width: 22ch; }
 .cta-chev { position: absolute; inset-inline-end: -6%; top: 50%; transform: translateY(-50%); opacity: .1; pointer-events: none; }
 .cta-chev .chev { width: 46vw; height: auto; color: #0b0b0c; }
@@ -826,7 +826,7 @@ html[dir='rtl'] .back .arrow { transform: none; }
 :root[data-theme='dark'] .lane-road { background: #26262b; }
 
 /* ============ Quick form ============ */
-.qf { padding-block: clamp(80px, 10vw, 140px); position: relative; }
+.qf { padding-block: clamp(56px, 7vw, 100px); position: relative; }
 .qf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
 .qf-route { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 14px; margin-top: 44px; direction: ltr; }
 html[dir='rtl'] .qf-route { direction: rtl; }
@@ -1016,8 +1016,8 @@ html[lang='ar'] .fr-h { font-weight: 900; line-height: 1.25; }
 
 
 /* ===== USP Strip ===== */
-.usps { padding: clamp(60px, 7vw, 100px) 0; background: var(--bg); }
-.usps-title { margin-bottom: clamp(32px, 4vw, 56px); text-wrap: balance; }
+.usps { padding: clamp(44px, 5.5vw, 76px) 0; background: var(--bg); }
+.usps-title { margin-bottom: clamp(24px, 3vw, 40px); text-wrap: balance; }
 .usp-strip {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -1067,7 +1067,7 @@ html[lang='ar'] .fr-h { font-weight: 900; line-height: 1.25; }
 }
 
 /* ===== Challenge + MMB block ===== */
-.challenge { padding: clamp(60px, 7vw, 100px) 0; background: var(--bg); }
+.challenge { padding: clamp(44px, 5.5vw, 76px) 0; background: var(--bg); }
 .challenge-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1152,8 +1152,7 @@ html[lang='ar'] .fr-h { font-weight: 900; line-height: 1.25; }
 :root[data-theme='dark'] .hv-accent-text { fill: var(--y); }
 
 
-/* Split block "big" variant — for Our Model and similar prominent splits */
-.split-big .h2 { font-size: clamp(40px, 6.2vw, 88px); line-height: 1.02; letter-spacing: -.028em; }
-.split-big .lead { font-size: clamp(16px, 1.3vw, 20px); line-height: 1.7; }
-.split-big { padding-block: clamp(90px, 11vw, 160px); }
+/* Split body paragraphs: tighter spacing to make richer content read cleanly */
+.about-grid .lead + .lead { margin-top: 16px; }
+.about-grid .lead strong { color: var(--text); font-weight: 800; }
 

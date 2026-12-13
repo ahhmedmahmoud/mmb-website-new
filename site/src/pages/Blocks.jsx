@@ -339,16 +339,20 @@ function Pains({ b, ui }) {
   )
 }
 
+function renderBold(text) {
+  const parts = text.split(/(\*\*[^*]+\*\*)/g)
+  return parts.map((p, i) => p.startsWith('**') && p.endsWith('**') ? <strong key={i}>{p.slice(2, -2)}</strong> : p)
+}
+
 function Split({ b }) {
-  const big = b.big ? ' split-big' : ''
   return (
-    <section className={`section${big}`}>
+    <section className="section">
       <div className="container about-grid">
         <div>
           <Reveal><Eyebrow>{b.eyebrow}</Eyebrow></Reveal>
           <Reveal as="h2" className="h2" i={1}>{b.title}</Reveal>
         </div>
-        <div>{b.body.map((p, i) => <Reveal as="p" key={i} className="lead" i={i + 2}>{p}</Reveal>)}</div>
+        <div>{b.body.map((p, i) => <Reveal as="p" key={i} className="lead" i={i + 2}>{renderBold(p)}</Reveal>)}</div>
       </div>
     </section>
   )

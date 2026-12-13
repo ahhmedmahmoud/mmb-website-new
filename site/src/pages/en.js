@@ -102,11 +102,14 @@ quote,
 { type: 'hero', eyebrow: 'Who we are',
 title: 'MMB Logistics.\nThe reliability modern supply chains demand.',
 body: "MMB Logistics is an Egyptian B2B container transportation company built to deliver the reliability, visibility, and professionalism that modern supply chains demand.\nWe operate a fully company-owned fleet of trucks equipped with real-time GPS tracking and comprehensive insurance.\nWe serve freight forwarders, manufacturers, exporters, and logistics operators across Egypt's most critical freight corridors." },
-    { type: 'split', big: true, eyebrow: 'Our model',
+    { type: 'split', eyebrow: 'Our model',
       title: 'Own the assets. Manage the people. Leverage the technology.',
       body: [
-        "Our model is simple:\nown the assets, manage the people, and leverage technology — so our clients never have to worry about subcontractor no-shows, missing tracking data, or unprotected cargo.",
-        "We are not a marketplace.\nWe are not a broker.\nWe are a dedicated, professional transportation partner."
+        "Our model is simple — and rare in the Egyptian market:\nwe own the assets, we manage the people ourselves, and we leverage technology at every stage of the trip.",
+        "**Own the assets:**\nEvery truck in the MMB fleet is registered to the company, serviced in our own workshop, and leaves for the road under our name.\nWe don't rent, and we don't lean on contractor trucks — so the service standard doesn't shift from one trip to the next.",
+        "**Manage the people:**\nWe hire our drivers ourselves, train them in safety and client-handling, and watch their performance from the control room.\nOur driver is part of MMB, with a career path inside the company — not 'a guy who happens to own a truck'.",
+        "**Leverage the technology:**\nGPS on every vehicle, a client portal we run ourselves, and an API feed that drops tracking data straight into our client's systems.\nTechnology here isn't a slogan — it's a daily tool that lifts the level of every trip.",
+        "We are not a marketplace.\nWe are not a broker.\nWe are a dedicated, professional transportation partner — contract with us once, and everything after that happens in our name, on our responsibility."
       ]},
     { type: 'cards', eyebrow: 'Mission & vision', title: "Where we're headed.", cols: 2, items: [
       ['Our mission', 'To set a new operational standard for container trucking in Egypt — where real-time tracking, full insurance, and contractual service levels are the baseline, not a premium.'],
