@@ -27,7 +27,7 @@ export default {
     { type: 'problem', text: "The container's cleared, and the truck is still \"on its way.\" Every hour costs you demurrage, and your production line is waiting." },
     { type: 'cards', eyebrow: 'How we solve it', title: 'No more "the truck is on its way."', items: [['We book ahead', 'Send us the container details and pickup is planned.'], ["Our truck, not a contractor's", 'No driver jumping to a better job.'], ['Watched all the way', 'A coordinator stays on it until delivery.']] },
     { type: 'checks', title: 'What you get', items: ['20/40ft FCL', 'Port ↔ factory', 'Factory ↔ warehouse', 'Empty return', 'GPS tracking', 'Insurance'], fits: 'Importers, exporters, manufacturers, forwarders' },
-    { type: 'faq', items: [['Do you move reefers?', 'Not yet. We currently specialise in dry 20ft and 40ft containers.'], ['Do you handle loose cargo or LCL?', 'No, we handle full container loads only.'], ['Which areas do you cover?', "Egypt's key port and industrial corridors, and growing. Tell us your route and we'll confirm."]] },
+    { type: 'faq', items: [['Do you move reefers?', 'Yes. We run 13.60 m reefer trailers for chilled and frozen cargo. Tell us your temperature range and route — we\'ll confirm.'], ['Do you handle loose cargo or LCL?', 'No, we handle full container loads only.'], ['Which areas do you cover?', "Egypt's key port and industrial corridors, and growing. Tell us your route and we'll confirm."]] },
     quote,
   ] },
 
@@ -92,8 +92,9 @@ export default {
     { type: 'cards', eyebrow: 'Our persona', title: 'Clear. Direct. Warm.', cols: 3, items: [['Confident, not loud', 'Better proof, not bigger promises.'], ['Practical', 'Our trucks, our drivers, our control room.'], ['Transparent', 'Real screens, real workflows.'], ['Human', 'The team behind every trip.'], ['Dependable', 'Insured cargo, followed 24/7.']] },
     { type: 'table', eyebrow: "How we're built differently", title: 'Not a platform. Not a broker. We are the fleet.', head: ['', 'Broker / Platform', 'Contractor', 'MMB'], rows: [['Who owns the truck?', 'Someone else', 'Him or his network', 'Us'], ['Who manages the driver?', 'No one directly', 'Sometimes', 'Us'], ['GPS tracking', 'Depends', 'Rarely', 'Every truck'], ['Insurance', 'Varies', 'Partial or none', 'Full'], ['SLA contract', 'Sometimes', 'No', 'Always']] },
     { type: 'split', eyebrow: 'Our people', title: 'Behind every truck, people who know the job.', body: ['From the operations team watching every trip to the drivers we select and train ourselves. Our drivers aren\'t "a truck passing through" — they\'re part of the company, with a path to grow.'] },
-    { type: 'quote', text: "We're not the biggest trucking company in Egypt — yet. But we intend to be the one you can count on most.", by: 'Nader Omran, Managing Director' },
-    { type: 'timeline', eyebrow: 'Just getting started', title: 'Growing step by step — so every step is solid.', body: "We started with Egypt's key port and industrial corridors, and we're expanding into new routes and services as our clients need them. We won't enter a region until we can serve it to the same standard.", items: [['Today', 'Dry 20/40ft containers on core corridors'], ['Next', 'New corridors, storage solutions, reefer containers']] },
+    { type: 'quote', text: "We're not the biggest trucking company in Egypt — yet. But we intend to be the one you can count on most.", by: 'Nader Omran, Managing Director & Founder' },
+    { type: 'cards', eyebrow: 'Leadership', title: 'The person who signs the contract is the one who delivers on it.', cols: 2, items: [['Nader Omran — MD & Founder', 'Leads MMB operations since its founding in 2025. Personally handles key enterprise accounts, approves strategic contracts, and sets the quality bar.'], ['Operating team', 'Operations, fleet, and control room leads working to expand capacity without compromising service standards.']] },
+    { type: 'timeline', eyebrow: 'Just getting started', title: 'Growing step by step — so every step is solid.', body: "We started with Egypt's key port and industrial corridors, and we're expanding into new routes and services as our clients need them. We won't enter a region until we can serve it to the same standard.", items: [['Today', 'Dry 20/40ft containers, 13.60 m reefer + curtainsider trailers, cross-border to KSA, and logistics consulting'], ['Next', 'New corridors, storage solutions, and expanded regional reefer transport']] },
     { type: 'cta', title: "Want to know if we fit your operation? Let's talk.", button: 'Request a Quote', href: '/contact' },
   ] },
 
@@ -131,7 +132,7 @@ export default {
     { type: 'hero', eyebrow: 'Exporters', title: "The vessel cut-off doesn't wait. Neither do we.", body: 'From your factory or packhouse to the port before cut-off. Our truck, tracked live, with your cargo insured.', cta: ['Request a Quote', '/contact'] },
     { type: 'pains', items: ['The truck was late and the shipment missed the vessel.', 'Export season, and every truck is booked.', 'High-value goods on an uninsured truck.'] },
     { type: 'related', items: [0, 1, 3] },
-    { type: 'faq', items: [['Does my cargo need refrigeration?', "Reefer containers aren't available yet — they're part of our expansion plan. Talk to us and we'll let you know as soon as they are."]] },
+    { type: 'faq', items: [['Do you offer reefer transport?', 'Yes. We run 13.60 m reefer trailers for chilled and frozen loads. Contact us to discuss supported temperature ranges and operational details.']] },
     indCta,
   ] },
   '/industries/manufacturers': { meta: 'Manufacturers', blocks: [
