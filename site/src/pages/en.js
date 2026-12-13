@@ -16,7 +16,7 @@ export default {
   ui: { faq: 'FAQ', fits: 'Best for', youGet: "What you get", related: 'Recommended services', pains: "We know what you're dealing with", how: 'How we solve it', problem: 'The problem', back: 'Back', readTime: 'Read time', notFound: "This page doesn't exist.", home: 'Go home' },
 
   '/services': { meta: 'Services', blocks: [
-    { type: 'hero', eyebrow: 'Our Services', title: 'One thing done right — and everything around it.', body: "We don't do everything in logistics. We move 20ft and 40ft containers for businesses — and wrap every trip with what makes it dependable: our own truck, live tracking, insurance, and a clear contract.", cta: ['Request a Quote', '/contact'] },
+    { type: 'hero', eyebrow: 'Our services', title: 'Six services.\nOne operational standard.', body: "At MMB Logistics, we don't do everything in logistics.\nWe specialise in B2B container transport — and build every service on assets we own.\nEvery trip is wrapped with a company-owned truck, live tracking, full insurance, and a written SLA.", cta: ['Request a Quote', '/contact'] },
 { type: 'links', title: 'Seven services', items: svcLinks },
 { type: 'checks', eyebrow: 'Every trip', title: 'No "premium package." This is our baseline.', body: 'Elsewhere, tracking, insurance and contracts are sold as add-ons. With us they come with every trip — no need to ask.', items: ['MMB-owned truck', 'Trained, monitored driver', 'Live GPS', 'Full insurance', 'An operations coordinator who answers'] },
 { type: 'cta', title: "Not sure where to start? Tell us what you move — we'll suggest the setup.", button: 'Talk to us', href: '/contact' },
@@ -32,7 +32,7 @@ quote,
 ] },
 
 '/services/dedicated-fleet': { meta: 'Dedicated Fleet', blocks: [
-{ type: 'hero', eyebrow: 'Service 02 · Dedicated Fleet', title: 'Trucks reserved for your operation — like your own fleet.', body: "If containers move every week, you shouldn't hunt for a truck every time. We assign you fixed capacity and priority scheduling — without the cost of buying, maintaining or staffing a fleet.", cta: ['Request a Quote', '/contact'] },
+{ type: 'hero', eyebrow: 'Service 02 · Dedicated Fleet', title: 'Fixed capacity.\nMMB standards.', body: "If your containers move every week, you shouldn't be hunting for a truck every time.\nWe assign you capacity from our own fleet — ran by us, with priority scheduling and our full standards — without the cost of buying, maintaining, or staffing a fleet.", cta: ['Request a Quote', '/contact'] },
     { type: 'problem', text: 'In peak season trucks vanish and rates spike. You need something fixed to plan production around.' },
     { type: 'cards', eyebrow: 'How we solve it', title: 'Fixed capacity to build your plan on.', cols: 2, items: [['Reserved capacity', 'An agreed number of trucks, ready for you.'], ['Priority scheduling', 'Your loads come first.'], ['Flexible', 'Scale up or down with the season.'], ['Familiar faces', 'The same drivers learn your site and procedures.']] },
     { type: 'checks', title: 'What you get', items: ['Dedicated trucks', 'Monthly transport plan', 'Periodic performance report', 'One account coordinator', 'SLA'], fits: 'Manufacturers, FMCG, 3PLs, steady-volume exporters' },
@@ -69,7 +69,7 @@ quote,
 ] },
 
 '/services/cross-border': { meta: 'Cross-Border Transport', blocks: [
-{ type: 'hero', eyebrow: 'Service 06 · Cross-Border', title: 'Your cargo crosses borders — to MMB standards.', body: 'Reliable cross-border road freight connecting your business to regional markets. With our owned fleet and an experienced operations team, we manage every stage — from customs and border procedures to final delivery.', cta: ['Request a Quote', '/contact'] },
+{ type: 'hero', eyebrow: 'Service 06 · Cross-Border Transportation', title: 'Connecting businesses across regional markets.\nOn-time. Compliant. Visible.', body: 'We provide reliable cross-border transportation solutions, connecting businesses across regional markets through safe and efficient road freight.\nWith our owned fleet and experienced operations team, we manage every stage — from customs and border procedures to final delivery — with a focus on reliability, visibility, compliance, and on-time delivery.', cta: ['Request a Quote', '/contact'] },
 { type: 'problem', text: 'An international shipment passed between several carriers and agents, missing paperwork at the border, and nobody holding the full picture.' },
 { type: 'cards', eyebrow: 'How we solve it', title: 'One accountable carrier, origin to destination.', cols: 2, items: [['Owned fleet', 'The same truck from pickup to delivery — no carrier hand-offs.'], ['Procedures managed', 'Customs and border formalities built into the trip plan.'], ['Continuous tracking', 'Live GPS visibility for the entire journey.'], ['Compliance & insurance', 'Regulatory compliance and full insurance cover.']] },
 { type: 'checks', title: 'What you get', items: ['Regional road freight', 'Customs coordination', 'GPS tracking', 'Full insurance', 'On-time delivery commitments'], fits: 'Exporters, international forwarders, and businesses trading in regional markets' },
@@ -78,7 +78,7 @@ quote,
 ] },
 
 '/services/logistics-consulting': { meta: 'Logistics Consulting', blocks: [
-{ type: 'hero', eyebrow: 'Service 07 · Consulting', title: 'Road experience, applied to your decisions.', body: 'We put our operating experience in container transport to work for you: analysing your current transport operations, pinpointing waste in time and cost, and designing a transport model that fits your volume and growth.', cta: ['Book a consultation', '/contact'] },
+{ type: 'hero', eyebrow: 'Service 07 · Logistics Consulting', title: 'Road experience.\nApplied to your decisions.', body: 'We put our operating experience in container transport to work for you.\nWe analyse your current transport operations, pinpoint waste in time and cost, and design a transport model that fits your volume and growth path.', cta: ['Book a consultation', '/contact'] },
 { type: 'problem', text: 'Transport costs that rise every year, recurring demurrage, and no clear view of where the leak is.' },
 { type: 'cards', eyebrow: 'Consulting areas', title: 'From diagnosis to an executable plan.', cols: 2, items: [['Cost analysis', 'Break down transport cost per lane and find savings.'], ['Route & capacity planning', 'The right mix of spot trips and dedicated fleet.'], ['Demurrage reduction', 'Organise port pickups to avoid delay penalties.'], ['Contract standards', 'Define SLA requirements and KPIs for your carriers.']] },
 { type: 'checks', title: 'Best for', items: ['Manufacturers with growing operations', 'Importers and exporters', 'Companies reviewing existing transport contracts'] },
@@ -123,7 +123,7 @@ body: "MMB Logistics is an Egyptian B2B container transportation company built t
 ] },
 
 '/industries': { meta: 'Industries', blocks: [
-{ type: 'hero', eyebrow: 'Who We Work With', title: 'Every business moves differently. We get yours.', body: "We work with businesses only. Whether you move containers for your clients, your factory or your exports, there's a setup built around how you operate." },
+{ type: 'hero', eyebrow: 'Industries we serve', title: 'Every business moves differently.\nWe get yours.', body: 'At MMB Logistics, we work with businesses only (B2B).\nWhether you move containers for your clients, your factory, or your exports — we have a setup built around how you operate, on a fleet we own end-to-end.' },
     { type: 'links', title: 'Choose your business', items: [
       ['Freight Forwarders', '"Your client asks where it is?"', '/industries/freight-forwarders'],
       ['3PL & Logistics', '"Need capacity you can count on?"', '/industries/3pl'],
@@ -136,40 +136,40 @@ body: "MMB Logistics is an Egyptian B2B container transportation company built t
 ] },
 
 '/industries/freight-forwarders': { meta: 'Freight Forwarders', blocks: [
-{ type: 'hero', eyebrow: 'Freight Forwarders', title: 'You sell your client a service. We make it look even better.', body: "Offer your clients live tracking, SLAs and insurance — without owning a single truck. We're your trucking arm.", cta: ['Request a Quote', '/contact'] },
+{ type: 'hero', eyebrow: 'Freight Forwarders', title: 'You sell your client a service.\nWe make it look even better.', body: 'Offer your clients live tracking, written SLAs, and full insurance — without owning a single truck.\nWe are the trucking arm that operates under your name.', cta: ['Request a Quote', '/contact'] },
     { type: 'pains', items: ['The contractor confirms at night and no-shows in the morning.', 'Your client wants a report; all you have is "the driver says he\'s close."', "Your client wants an SLA, and you can't guarantee the people under you."] },
 { type: 'split', eyebrow: 'How we solve it', title: 'A trucking arm you can sell under your name.', body: ["Our own truck means a real appointment. GPS and a tracking link you can share. Performance reports you present under your name. A written SLA you can build your own client's SLA on."] },
     { type: 'related', items: [0, 2, 4] }, indCta,
   ] },
   '/industries/3pl': { meta: '3PL & Logistics', blocks: [
-    { type: 'hero', eyebrow: '3PL & Logistics Providers', title: 'Steady trucking capacity — without buying a truck.', body: 'When your volume grows, we grow with it. A dedicated fleet, priority scheduling, and consistent standards you can write into your own contracts.', cta: ['Request a Quote', '/contact'] },
+    { type: 'hero', eyebrow: '3PL & Logistics Providers', title: 'Steady trucking capacity.\nWithout buying a truck.', body: 'When your volume grows, we grow with it.\nA dedicated fleet, priority scheduling, and consistent standards you can write into your own client contracts.\nPlus an API feed that drops tracking data straight into your systems.', cta: ['Request a Quote', '/contact'] },
     { type: 'pains', items: ['In peak season trucks disappear and rates explode.', 'Every contractor delivers differently — and your client blames you.', "Buying a fleet is a cost and risk you didn't plan for."] },
 { type: 'related', items: [1, 4, 2] }, indCta,
 ] },
 '/industries/importers': { meta: 'Importers', blocks: [
-{ type: 'hero', eyebrow: 'Importers', title: 'Container cleared? Our truck is already waiting.', body: 'Every day at the port costs you demurrage. We plan pickup in advance and deliver to your warehouse or factory on time.', cta: ['Request a Quote', '/contact'] },
+{ type: 'hero', eyebrow: 'Importers', title: 'Container cleared?\nOur truck is already waiting.', body: 'Every day at the port costs you demurrage.\nWe plan pickup in advance and deliver to your warehouse or factory on time.\nThen we return the empty to port — without you lifting a finger.', cta: ['Request a Quote', '/contact'] },
 { type: 'pains', items: ["Demurrage piling up because there's no truck.", 'A price was agreed, then "diesel went up."', 'No idea where the container is.'] },
     { type: 'split', eyebrow: 'How we solve it', title: 'Quay to door, no surprises.', body: ['Advance booking, a clear fuel clause in the contract, and live tracking from port to door.'] },
     { type: 'related', items: [0, 4, 3] }, indCta,
   ] },
   '/industries/exporters': { meta: 'Exporters', blocks: [
-    { type: 'hero', eyebrow: 'Exporters', title: "The vessel cut-off doesn't wait. Neither do we.", body: 'From your factory or packhouse to the port before cut-off. Our truck, tracked live, with your cargo insured.', cta: ['Request a Quote', '/contact'] },
+    { type: 'hero', eyebrow: 'Exporters', title: "The vessel cut-off doesn't wait.\nNeither do we.", body: 'From your factory or packhouse to the port quay before cut-off.\nOnward to regional markets across the border, with customs cleared end-to-end.\nAll on a truck we own, with continuous monitoring, and full insurance on your cargo.', cta: ['Request a Quote', '/contact'] },
 { type: 'pains', items: ['The truck was late and the shipment missed the vessel.', 'Export season, and every truck is booked.', 'High-value goods on an uninsured truck.'] },
 { type: 'related', items: [0, 1, 3] },
 indCta,
 ] },
 '/industries/manufacturers': { meta: 'Manufacturers', blocks: [
-{ type: 'hero', eyebrow: 'Manufacturers', title: "Your production line shouldn't stop for a truck.", body: 'Raw materials in, finished goods out — on fixed schedules you can plan production around.', cta: ['Request a Quote', '/contact'] },
+{ type: 'hero', eyebrow: 'Manufacturers', title: "Your production line shouldn't stop for a truck.", body: 'Raw materials in, finished goods out.\nOn fixed schedules you can plan production around.\nWith dedicated capacity on demand, watched from our control room.', cta: ['Request a Quote', '/contact'] },
     { type: 'pains', items: ['Materials late, line stopped.', 'Hunting for a truck every single time.', 'No single person accountable.'] },
     { type: 'related', items: [1, 0, 4] }, indCta,
   ] },
   '/industries/fmcg': { meta: 'FMCG & Distribution', blocks: [
-    { type: 'hero', eyebrow: 'FMCG & Distribution', title: 'Steady volume needs steady transport.', body: 'When containers move every week, you need a partner, not a contractor. Dedicated trucks, a fixed schedule and regular performance reports.', cta: ['Request a Quote', '/contact'] },
+    { type: 'hero', eyebrow: 'FMCG & Distribution', title: 'Steady volume.\nSteady transport.', body: 'When containers move every week, you need a partner — not a contractor.\nDedicated trucks under our control.\nA fixed schedule.\nAnd regular performance reports with the numbers on the page.', cta: ['Request a Quote', '/contact'] },
     { type: 'related', items: [1, 2, 4] }, indCta,
   ] },
 
   '/fleet': { meta: 'Fleet & Tracking', blocks: [
-    { type: 'hero', eyebrow: 'Fleet & Tracking', title: 'Every truck you see is ours. Every truck of ours, you can see.', body: "A fleet wholly owned by MMB, with every truck GPS-tracked and system-connected. That's what gives our promises weight.", visual: 'truck' },
+    { type: 'hero', eyebrow: 'Fleet & tracking', title: 'Every truck you see is ours.\nEvery truck of ours, you can see.', body: "At MMB Logistics, every component of the fleet is in our hands.\nFully-owned trucks.\nDrivers employed and trained to our standards.\nGPS on every vehicle, piped live into our tracking platform.\nThat is what makes the commitments real — not just words.", visual: 'truck' },
 { type: 'cards', eyebrow: 'The fleet', title: 'Why own the trucks? So when we say "yes," we mean it.', items: [['Full control', 'We decide when a truck moves, not a contractor with another job.'], ['Scheduled maintenance', "Trucks are checked before they leave, so they don't break down en route."], ['Same standard every time', 'Same equipment, same standards, every trip.']] },
     { type: 'containers' },
     { type: 'cards', eyebrow: 'Trailers', title: '13.60 m curtainsider trailer.\nBuilt for fast side-loading.', cols: 1, items: [['Curtainsider 13.60 m', 'A trailer with fully opening curtain sides, for faster loading and unloading from either side.']] },
@@ -184,7 +184,7 @@ indCta,
   ] },
 
   '/insights': { meta: 'Insights', blocks: [
-    { type: 'hero', eyebrow: 'Insights', title: 'Know the road before you ship.', body: 'Practical guides for anyone moving containers in Egypt: cutting demurrage, choosing a trucking partner, understanding your contract. From people who live on the road.' },
+    { type: 'hero', eyebrow: 'Insights', title: 'Know the road.\nBefore you ship.', body: "Practical guides from MMB Logistics for anyone moving containers in Egypt.\nCutting demurrage, choosing a trucking partner, reading your contract.\nFrom people who live on the road every day." },
     { type: 'posts', cats: ['All', 'Guides', 'Ports & Customs', 'Contracts & Costs', 'Transport Tech', 'MMB News'], read: 'Read', items: [
       ['Contracts & Costs', '7 questions to ask any trucking company before you sign', '/insights/7-questions'],
       ['Guides', 'Port-to-factory container transport: a step-by-step guide'],
