@@ -4,7 +4,7 @@ import { ease } from './ui'
 
 export function useTheme() {
   const [theme, setTheme] = useState(() => {
-    try { return localStorage.getItem('mmb-theme') || 'light' } catch { return 'light' }
+    try { return localStorage.getItem('mmb-theme') || 'dark' } catch { return 'dark' }
   })
   useEffect(() => {
     document.documentElement.dataset.theme = theme
