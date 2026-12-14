@@ -171,10 +171,10 @@ const QF = {
     err: 'يرجى استكمال البيانات المطلوبة', phoneErr: 'يرجى إدخال رقم صحيح (١١ رقمًا)', sendErr: 'تعذّر الإرسال. حاول مرة أخرى أو اتصل بنا.', full: 'تحتاج إلى تفاصيل أكثر؟ النموذج الكامل', start: 'الميناء', end: 'وجهتك',
   },
   en: {
-    eyebrow: 'Quick quote', title: 'Send us your route. Watch the truck move.', body: 'Every field you fill moves the truck closer. Send it and we reply within one business day.',
-    name: 'Your name', phone: 'Mobile number', from: 'From?', to: 'To?', size: 'Container size', sizes: ['20 ft', '40 ft'],
-    send: 'Send request', sending: 'Truck rolling…', ok: 'Request received ✓', okBody: 'Our team will call you shortly with a clear quote.', again: 'Send another',
-    err: 'Fill in the missing fields', phoneErr: 'Enter a valid 11-digit number', sendErr: 'Could not send. Try again or call us.', full: 'Need more detail? Full form', start: 'Port', end: 'Destination',
+    eyebrow: 'Quick quote', title: 'Request a quick quote.', body: 'Share your route and container size. Our team responds within one business day.',
+    name: 'Full name', phone: 'Mobile number', from: 'Origin', to: 'Destination', size: 'Container size', sizes: ['20 ft', '40 ft'],
+    send: 'Send request', sending: 'Sending…', ok: 'Request received ✓', okBody: 'Our team will contact you shortly with a defined quote.', again: 'Submit another request',
+    err: 'Please complete the required fields', phoneErr: 'Enter a valid 11-digit number', sendErr: 'The request could not be sent. Please try again or call us.', full: 'Detailed requirements? Use the full form', start: 'Port', end: 'Destination',
   },
 }
 export function QuickForm({ lang, Link }) {

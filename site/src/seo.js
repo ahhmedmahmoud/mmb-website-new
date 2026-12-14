@@ -8,7 +8,7 @@ const home = {
   },
   en: {
     title: 'MMB for Logistics | 20/40ft container transport, owned fleet',
-    description: 'Dry 20ft and 40ft FCL container trucking in Egypt on a company-owned fleet, with GPS tracking and contract-grade SLA and insurance terms.',
+    description: 'Dry 20ft and 40ft FCL container trucking in Egypt on a company-owned fleet, with GPS tracking and contractual SLA and insurance terms.',
   },
 }
 
@@ -22,7 +22,7 @@ export const SEO = {
   '/about': inner('من نحن', 'شركة مصرية لنقل الحاويات للشركات بأسطول مملوك وغرفة تحكم تتتابع كل رحلة.', 'About', 'An Egyptian B2B container trucking company: owned fleet, trained drivers, and a control room on every trip.'),
   '/services': inner('خدماتنا', 'خدمات نقل الحاويات الجافة ٢٠ و٤٠ قدم: أسطول مخصص، تتبّع GPS، تأمين وفق العقد، SLA، ونقل عبر الحدود.', 'Services', 'Dry 20/40ft FCL trucking, dedicated fleet, GPS tracking, contract insurance, SLA and cross-border moves.'),
   '/services/container-transportation': inner('نقل الحاويات', 'نقل FCL جاف ٢٠ و٤٠ قدم بين الموانئ والمناطق الصناعية في مصر.', 'Container Transportation', 'Dry 20/40ft FCL haulage between Egyptian ports and industrial zones.'),
-  '/services/dedicated-fleet': inner('أسطول مخصص', 'شاحنات محجوزة لعملياتك المتكررة بأولوية في الجدولة.', 'Dedicated Fleet', 'Reserved trucks and priority scheduling for recurring volume.'),
+  '/services/dedicated-fleet': inner('أسطول مخصص', 'شاحنات محجوزة لعملياتك المتكررة بأولوية في الجدولة.', 'Dedicated Fleet', 'Reserved capacity and priority scheduling for recurring volume.'),
   '/services/gps-tracking': inner('التتبّع وبوابة العميل', 'تتبّع GPS لشاحنات MMB ومتابعة للعملاء المتعاقدين.', 'GPS Tracking', 'GPS tracking on MMB trucks and updates for contracted accounts.'),
   '/services/insured-transportation': inner('النقل المؤمَّن', 'تغطية تأمينية تُحدَّد بنودها في عقد النقل.', 'Insured Transportation', 'Insurance cover as specified in the transport contract.'),
   '/services/sla-transport': inner('النقل بعقود SLA', 'مواعيد ومعايير مكتوبة وقابلة للقياس.', 'SLA Transport', 'Written, measurable pickup and delivery commitments.'),
@@ -30,11 +30,11 @@ export const SEO = {
   '/services/logistics-consulting': inner('الاستشارات اللوجستية', 'تحليل تكلفة ومسارات نقل الحاويات وخفض الأرضيات.', 'Logistics Consulting', 'Container transport cost, routing and demurrage consulting.'),
   '/industries': inner('القطاعات', 'نقل حاويات لشركات الشحن و3PL والمستوردين والمصانع ومراكز التوزيع.', 'Industries', 'Container trucking for forwarders, 3PLs, importers, factories and distribution.'),
   '/industries/freight-forwarders': inner('شركات الشحن', 'ذراع نقل بأسطول مملوك لشركات الفورواردرز.', 'Freight Forwarders', 'An owned-fleet trucking arm for freight forwarders.'),
-  '/industries/3pl': inner('شركات 3PL', 'سعة نقل ثابتة لشركات اللوجستيات دون شراء أسطول.', '3PL', 'Steady trucking capacity for 3PLs without buying a fleet.'),
+  '/industries/3pl': inner('شركات 3PL', 'سعة نقل ثابتة لشركات اللوجستيات دون شراء أسطول.', '3PL', 'Scalable trucking capacity for 3PLs without fleet ownership.'),
   '/industries/importers': inner('المستوردون', 'استلام الحاوية بعد الإفراج وتسليمها للمنشأة وإعادة الفارغة.', 'Importers', 'Port pickup after clearance, delivery to site, empty return.'),
-  '/industries/exporters': inner('المصدّرون', 'نقل حاويات التصدير إلى الميناء قبل موعد الـ Cut-off.', 'Exporters', 'Export boxes to port before vessel cut-off.'),
-  '/industries/manufacturers': inner('المصانع', 'نقل خامات ومنتجات بمواعيد تبني عليها خطة الإنتاج.', 'Manufacturers', 'Inbound materials and outbound goods on a plan you can run to.'),
-  '/industries/fmcg': inner('FMCG والتوزيع', 'نقل حاويات جافة بأحجام ثابتة لشركات السلع الاستهلاكية.', 'FMCG', 'Dry-container moves for steady FMCG volume.'),
+  '/industries/exporters': inner('المصدّرون', 'نقل حاويات التصدير إلى الميناء قبل موعد الـ Cut-off.', 'Exporters', 'Export containers delivered to port ahead of vessel cut-off.'),
+  '/industries/manufacturers': inner('المصانع', 'نقل خامات ومنتجات بمواعيد تبني عليها خطة الإنتاج.', 'Manufacturers', 'Scheduled inbound materials and outbound goods for production continuity.'),
+  '/industries/fmcg': inner('FMCG والتوزيع', 'نقل حاويات جافة بأحجام ثابتة لشركات السلع الاستهلاكية.', 'FMCG', 'Dry container transport for recurring FMCG volume.'),
   '/industries/warehousing': inner('المخازن ومراكز التوزيع', 'جدولة استلام وتسليم الحاويات للمخازن ومراكز التوزيع.', 'Warehousing', 'Scheduled container in/out for warehouses and DCs.'),
   '/fleet': inner('الأسطول والتتبع', 'أسطول مملوك لـ MMB مع تتبّع GPS وغرفة تحكم.', 'Fleet & Tracking', 'MMB-owned trucks, GPS tracking and a control room.'),
   '/insights': inner('المدونة', 'أدلة عملية لنقل الحاويات في مصر: أرضيات، عقود، و٢٠ مقابل ٤٠ قدم.', 'Insights', 'Practical guides on container trucking in Egypt: demurrage, contracts, 20 vs 40ft.'),
