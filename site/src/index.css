@@ -55,10 +55,10 @@
   color-scheme: dark;
 }
 :root {
-  --ff-ar: 'Cairo', 'Archivo', system-ui, sans-serif;
-  --ff-en: 'Archivo', 'Cairo', system-ui, sans-serif;
-  --ff-ar-display: 'Cairo', 'Archivo', system-ui, sans-serif;
-  --ff-en-display: 'Archivo', 'Cairo', system-ui, sans-serif;
+  --ff-ar: 'Cairo', 'TT Hoves Pro', system-ui, sans-serif;
+  --ff-en: 'TT Hoves Pro', 'Cairo', system-ui, sans-serif;
+  --ff-ar-display: 'Cairo', 'TT Hoves Pro', system-ui, sans-serif;
+  --ff-en-display: 'TT Hoves Pro', 'Cairo', system-ui, sans-serif;
   --ff-mono: 'JetBrains Mono', ui-monospace, monospace;
   --pad: clamp(16px, 4vw, 56px);
   --max: 1440px;

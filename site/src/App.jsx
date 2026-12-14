@@ -187,7 +187,7 @@ export function TruckLane({ reverse = false }) {
           <svg viewBox="0 0 160 60">
             <rect x="0" y="6" width="104" height="40" rx="5" fill="var(--truck)" />
             <path d="M52 10h12l13 16-13 16H52l13-16z" fill="#f5f80b" /><path d="M70 10h12l13 16-13 16H70l13-16z" fill="var(--truck-2)" />
-            <text x="12" y="34" fill="var(--truck-2)" fontFamily="Archivo, sans-serif" fontWeight="900" fontSize="18">MMB</text>
+            <text x="12" y="34" fill="var(--truck-2)" fontFamily="TT Hoves Pro, sans-serif" fontWeight="900" fontSize="18">MMB</text>
             <path d="M108 16h28l18 18v14h-46z" fill="var(--truck)" /><path d="M114 20h20l12 12h-32z" fill="#f5f80b" />
             {[22, 44, 134].map((x) => <circle key={x} className="lw" cx={x} cy="50" r="9" fill="#222" stroke="#999" strokeWidth="3" strokeDasharray="5 4" />)}
           </svg>

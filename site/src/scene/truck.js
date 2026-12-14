@@ -40,7 +40,7 @@ export function chevronTexture(theme = 'light') {
   const ink = inv ? '#141416' : '#f2f2f2'
   chev(560, inv ? '#141416' : '#f5f80b'); chev(680, ink); chev(800, ink)
   g.fillStyle = ink
-  g.font = '900 92px Archivo, Arial Black, sans-serif'
+  g.font = '900 92px "TT Hoves Pro", Arial Black, sans-serif'
   g.fillText('MMB', 120, 160)
   const tex = (texCache[theme] = new THREE.CanvasTexture(c))
   tex.colorSpace = THREE.SRGBColorSpace
