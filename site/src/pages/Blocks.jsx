@@ -128,7 +128,7 @@ function PortalVisual() {
         <rect x="20" y="20" width="480" height="40" className="hv-panel" />
         <circle cx="40" cy="40" r="5" className="hv-accent-fill" /><circle cx="58" cy="40" r="5" className="hv-dot" /><circle cx="76" cy="40" r="5" className="hv-dot" />
         <text x="260" y="45" textAnchor="middle" className="hv-text-muted" fontFamily="monospace" fontSize="10" letterSpacing="2">MMB · CLIENT PORTAL</text>
-        {[[40,80,'ACTIVE','12'],[180,80,'ON-TIME','98%'],[320,80,'INSURED','100%']].map(([x,y,l,v],i)=>(
+        {[[40,80,'ACTIVE','12'],[180,80,'TRACKED','100%'],[320,80,'INSURED','100%']].map(([x,y,l,v],i)=>(
           <g key={i} transform={`translate(${x},${y})`}>
             <rect x="0" y="0" width="128" height="68" className="hv-panel" rx="8" />
             <text x="14" y="26" className="hv-text-muted" fontFamily="monospace" fontSize="9" letterSpacing="2">{l}</text>

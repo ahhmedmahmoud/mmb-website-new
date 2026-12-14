@@ -7,8 +7,8 @@ const home = {
     description: 'نقل حاويات جافة ٢٠ و٤٠ قدم للشركات في مصر، بأسطول مملوك، تتبّع GPS، وتأمين وعقود SLA وفق التعاقد. من الميناء إلى منشأتك.',
   },
   en: {
-    title: 'MMB for Logistics | 20/40ft container transport, owned fleet',
-    description: 'Dry 20ft and 40ft FCL container trucking in Egypt on a company-owned fleet, with GPS tracking and contractual SLA and insurance terms.',
+    title: 'MMB for Logistics | B2B container transport in Egypt',
+    description: 'Dry 20ft and 40ft FCL container trucking in Egypt on a company-owned fleet, with GPS monitoring, insurance and contracted service levels.',
   },
 }
 
@@ -19,7 +19,7 @@ const inner = (arTitle, arDesc, enTitle, enDesc) => ({
 
 export const SEO = {
   '/': home,
-  '/about': inner('من نحن', 'شركة مصرية لنقل الحاويات للشركات بأسطول مملوك وغرفة تحكم تتتابع كل رحلة.', 'About', 'An Egyptian B2B container trucking company: owned fleet, trained drivers, and a control room on every trip.'),
+  '/about': inner('من نحن', 'شركة مصرية لنقل الحاويات للشركات بأسطول مملوك وغرفة تحكم تتتابع كل رحلة.', 'About', 'Corporate overview of MMB Logistics: company-owned fleet, employed drivers and central operational control.'),
   '/services': inner('خدماتنا', 'خدمات نقل الحاويات الجافة ٢٠ و٤٠ قدم: أسطول مخصص، تتبّع GPS، تأمين وفق العقد، SLA، ونقل عبر الحدود.', 'Services', 'Dry 20/40ft FCL trucking, dedicated fleet, GPS tracking, contract insurance, SLA and cross-border moves.'),
   '/services/container-transportation': inner('نقل الحاويات', 'نقل FCL جاف ٢٠ و٤٠ قدم بين الموانئ والمناطق الصناعية في مصر.', 'Container Transportation', 'Dry 20/40ft FCL haulage between Egyptian ports and industrial zones.'),
   '/services/dedicated-fleet': inner('أسطول مخصص', 'شاحنات محجوزة لعملياتك المتكررة بأولوية في الجدولة.', 'Dedicated Fleet', 'Reserved capacity and priority scheduling for recurring volume.'),
@@ -41,7 +41,7 @@ export const SEO = {
   '/insights/7-questions': inner('٧ أسئلة قبل التعاقد', 'سبعة أسئلة يجب طرحها على أي شركة نقل حاويات قبل التوقيع.', '7 questions before you sign', 'Seven questions to ask any container trucking company before you sign.'),
   '/insights/port-to-factory': inner('من الميناء إلى المصنع', 'كيف تنقل حاويتك من الميناء إلى المصنع دون أرضيات أو تأخير.', 'Port to factory', 'How to move a container from port to factory without demurrage.'),
   '/insights/20-vs-40': inner('حاوية ٢٠ أم ٤٠ قدم', 'كيف تختار مقاس الحاوية المناسب لشحنتك.', '20ft vs 40ft', 'How to choose between a 20ft and 40ft container.'),
-  '/contact': inner('اطلب عرض سعر', 'اطلب عرض سعر لنقل حاويات ٢٠ و٤٠ قدم في مصر.', 'Request a Quote', 'Request a quote for 20/40ft container trucking in Egypt.'),
+  '/contact': inner('اطلب عرض سعر', 'اطلب عرض سعر لنقل حاويات ٢٠ و٤٠ قدم في مصر.', 'Request a Proposal', 'Request a commercial proposal for 20 ft and 40 ft container transport in Egypt.'),
 }
 
 export const ROUTES = Object.keys(SEO)
