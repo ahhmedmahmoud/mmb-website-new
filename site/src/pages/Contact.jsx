@@ -151,7 +151,7 @@ export default function ContactPage({ data }) {
                 <div key={k}><dt>{k}</dt><dd>{k.match(/تليفون|Phone/) ? <a href={`tel:${d}`} dir="ltr">{d}</a> : k.match(/إيميل|Email/) ? <a href={`mailto:${d}`}>{d}</a> : d}</dd></div>
               ))}
             </dl>
-            <iframe className="map-embed" title="MMB — Maadi, Cairo" loading="lazy" src="https://www.google.com/maps?q=Maadi,+Cairo,+Egypt&output=embed" />
+            <iframe className="map-embed" title="MMB, Maadi, Cairo" loading="lazy" src="https://www.google.com/maps?q=Maadi,+Cairo,+Egypt&output=embed" />
           </div>
           <div className="side-box other">
             {c.other.map(([k, d]) => <p key={k}><span>{k}</span><a href={d.includes('@') ? `mailto:${d}` : '/contact'}>{d}</a></p>)}
