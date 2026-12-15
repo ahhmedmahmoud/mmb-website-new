@@ -428,7 +428,7 @@ function Quote({ b }) {
       <div className="container">
         <Reveal as="figure" className="pull">
           <blockquote>«{b.text}»</blockquote>
-          <figcaption>— {b.by}</figcaption>
+          <figcaption>{b.by}</figcaption>
         </Reveal>
       </div>
     </section>
