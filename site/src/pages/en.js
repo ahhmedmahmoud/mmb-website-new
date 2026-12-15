@@ -89,7 +89,7 @@ export default {
     { type: 'problem', text: 'Multiple carriers and intermediaries increase the risk of documentation gaps, border delay and incomplete information.' },
     { type: 'cards', eyebrow: 'Our approach', title: 'One carrier, from origin to destination.', cols: 2, items: [['Single vehicle', 'No carrier transfer between collection and delivery.'], ['Planned procedures', 'Customs and border stages included in the trip plan.'], ['Continuous visibility', 'GPS monitoring across the journey.'], ['Compliance and insurance', 'Regulatory requirements addressed and insurance in place.']] },
     { type: 'checks', title: 'Scope of service', items: ['Regional road freight', 'Customs coordination', 'GPS monitoring', 'Insurance', 'Agreed delivery commitments'], fits: 'Exporters, international forwarders and companies trading in regional markets' },
-    { type: 'faq', items: [['Which destinations are served?', 'Duba in Saudi Arabia, with operations through the Nuweiba–Aqaba crossing. Salloum is planned. Share your destination to confirm feasibility and timing.']] },
+    { type: 'faq', items: [['Which destinations are served?', 'Duba in Saudi Arabia, with operations through the Nuweiba and Aqaba crossing. Salloum is planned. Share your destination to confirm feasibility and timing.']] },
     quote,
   ] },
 
@@ -278,7 +278,7 @@ export default {
       service: ['Service type', ['Single trip', 'Recurring', 'Dedicated fleet', 'Not sure']],
       size: ['Container size', ['20 ft', '40 ft', 'Both']],
       from: ['Origin', 'e.g. Alexandria Port'], to: ['Destination', 'e.g. 6th of October City'],
-      volume: ['Containers per month (approx.)', ['1–5', '6–20', '21–50', '50+']],
+      volume: ['Containers per month (approx.)', ['1 to 5', '6 to 20', '21 to 50', '50+']],
       cargo: ['Cargo type', 'Optional'], date: ['Earliest date required'],
       name: ['Full name'], company: ['Company'],
       biz: ['Business type', ['Freight forwarding', '3PL', 'Import/Export', 'Manufacturer', 'FMCG', 'Other']],

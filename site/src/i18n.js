@@ -32,7 +32,7 @@ export const content = {
       trip: 'رقم الرحلة', box: 'حاوية', from: 'من', to: 'إلى', status: 'الحالة',
       transit: 'في الطريق', eta: 'الوصول المتوقع', insured: 'مؤمَّنة', gps: 'GPS مباشر',
       sample: 'بيانات توضيحية', close: 'إغلاق',
-      routes: [['ميناء الإسكندرية', '٦ أكتوبر'], ['ميناء بورسعيد شرق', 'العاشر من رمضان'], ['ميناء الدخيلة', 'القاهرة'], ['ميناء سفاجا', 'ضبا – السعودية']],
+      routes: [['ميناء الإسكندرية', '٦ أكتوبر'], ['ميناء بورسعيد شرق', 'العاشر من رمضان'], ['ميناء الدخيلة', 'القاهرة'], ['ميناء سفاجا', 'ضبا، السعودية']],
     },
     stats: [
       ['١٠٠٪', 'أسطول مملوك للشركة'],
@@ -167,8 +167,8 @@ export const content = {
     coverage: {
       eyebrow: 'نطاق التغطية',
       title: 'من موانئ مصر إلى مناطقها الصناعية.. وحتى السعودية.',
-      body: 'نخدم موانئ الإسكندرية والدخيلة، وبورسعيد شرق وغرب، ودمياط، والسخنة، وسفاجا، ونربطها بالمناطق الصناعية الكبرى. وعبر الحدود نصل إلى ضبا في السعودية، ونعمل من منفذ نويبع – العقبة، ومنفذ السلوم قريبًا.',
-      places: ['الإسكندرية والدخيلة', 'بورسعيد شرق وغرب', 'دمياط', 'السخنة', 'سفاجا', 'منفذ نويبع – العقبة', 'السلوم (قريبًا)', 'ضبا – السعودية', 'القاهرة', '٦ أكتوبر', 'العاشر من رمضان'],
+      body: 'نخدم موانئ الإسكندرية والدخيلة، وبورسعيد شرق وغرب، ودمياط، والسخنة، وسفاجا، ونربطها بالمناطق الصناعية الكبرى. وعبر الحدود نصل إلى ضبا في السعودية، ونعمل من منفذ نويبع والعقبة، ومنفذ السلوم قريبًا.',
+      places: ['الإسكندرية والدخيلة', 'بورسعيد شرق وغرب', 'دمياط', 'السخنة', 'سفاجا', 'منفذ نويبع والعقبة', 'السلوم (قريبًا)', 'ضبا، السعودية', 'القاهرة', '٦ أكتوبر', 'العاشر من رمضان'],
       legend: ['ميناء', 'منطقة صناعية', 'منفذ ووجهة خارجية'], hint: 'اضغط على أي مدينة للاقتراب منها', back: 'عرض مصر كاملة',
     },
     insights: {
@@ -223,7 +223,7 @@ export const content = {
       trip: 'Trip', box: 'Container', from: 'Origin', to: 'Destination', status: 'Status',
       transit: 'In transit', eta: 'ETA', insured: 'Insured', gps: 'Live GPS',
       sample: 'Sample data', close: 'Close',
-      routes: [['Alexandria Port', '6th of October'], ['Port Said East', '10th of Ramadan'], ['El Dekheila Port', 'Cairo'], ['Safaga Port', 'Duba – Saudi Arabia']],
+      routes: [['Alexandria Port', '6th of October'], ['Port Said East', '10th of Ramadan'], ['El Dekheila Port', 'Cairo'], ['Safaga Port', 'Duba, Saudi Arabia']],
     },
     stats: [
       ['100%', 'Company-owned fleet'],
@@ -358,8 +358,8 @@ export const content = {
     coverage: {
       eyebrow: 'Geographic coverage',
       title: 'Egyptian ports and industrial zones, extending to Saudi Arabia.',
-      body: 'Coverage includes Alexandria and El Dekheila, Port Said East and West, Damietta, Sokhna and Safaga, connected to principal industrial zones. Regional operations reach Duba in Saudi Arabia through the Nuweiba – Aqaba crossing, with Salloum planned.',
-      places: ['Alexandria & El Dekheila', 'Port Said East & West', 'Damietta', 'Sokhna', 'Safaga', 'Nuweiba – Aqaba crossing', 'Salloum (planned)', 'Duba – Saudi Arabia', 'Cairo', '6th of October', '10th of Ramadan'],
+      body: 'Coverage includes Alexandria and El Dekheila, Port Said East and West, Damietta, Sokhna and Safaga, connected to principal industrial zones. Regional operations reach Duba in Saudi Arabia through the Nuweiba and Aqaba crossing, with Salloum planned.',
+      places: ['Alexandria & El Dekheila', 'Port Said East & West', 'Damietta', 'Sokhna', 'Safaga', 'Nuweiba and Aqaba crossing', 'Salloum (planned)', 'Duba, Saudi Arabia', 'Cairo', '6th of October', '10th of Ramadan'],
       legend: ['Port', 'Industrial zone', 'Border and regional'], hint: 'Select a city to zoom in', back: 'Return to national view',
     },
     insights: {
